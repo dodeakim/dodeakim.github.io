@@ -19,6 +19,7 @@
   "gin":                { "label": "Gin" },
   "vodka":              { "label": "Vodka" },
   "vanilla-vodka":      { "label": "Vanilla vodka", "is": "vodka" },
+  "cucumber-vodka":     { "label": "Cucumber vodka", "is": "vodka" },
   "tequila":            { "label": "Tequila" },
   "mezcal":             { "label": "Mezcal" },
   "brandy":             { "label": "Brandy" },
@@ -45,7 +46,8 @@
   "fernet":             { "label": "Fernet" },
   "sweet-vermouth":     { "label": "Sweet vermouth" },
   "dry-vermouth":       { "label": "Dry vermouth" },
-  "nocturne-jeju":      { "label": "Nocturne Jeju" },
+  "nocturne-jeju":      { "label": "Nocturne Jeju (matcha liqueur)" },
+  "chacha":             { "label": "Chacha (Korean tea spirit)" },
 
   "white-wine":         { "label": "White wine" },
   "red-wine":           { "label": "Red wine" },
@@ -87,5 +89,17 @@
   "mint":               { "label": "Mint", "buy": true },
   "orgeat":             { "label": "Orgeat", "buy": true },
   "coconut-cream":      { "label": "Coconut cream", "buy": true },
-  "lychee-syrup":       { "label": "Lychee syrup", "buy": true }
+  "lychee-syrup":       { "label": "Lychee syrup", "buy": true },
+  "grapefruit-juice":   { "label": "Grapefruit juice", "buy": true },
+  "pear-juice":         { "label": "Pear juice", "buy": true },
+  "sujeonggwa":         { "label": "Sujeonggwa", "buy": true },
+  "oolong-tea":         { "label": "Oolong tea", "buy": true },
+  "milk":               { "label": "Milk", "buy": true },
+  "honey":              { "label": "Honey", "buy": true },
+  "brown-sugar":        { "label": "Dark brown sugar", "buy": true },
+  "black-sugar-syrup":  { "label": "Black sugar syrup", "buy": true },
+  "agave-syrup":        { "label": "Agave syrup", "buy": true },
+  "butter":             { "label": "Butter", "buy": true },
+  "vinegar":            { "label": "Vinegar", "buy": true },
+  "buldak-sauce":       { "label": "Buldak sauce", "buy": true }
 }

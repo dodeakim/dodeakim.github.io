@@ -12,7 +12,7 @@ NS = {'a': 'http://www.w3.org/2005/Atom', 'm': 'http://search.yahoo.com/mrss/',
       'yt': 'http://www.youtube.com/xml/schemas/2015'}
 
 book = json.loads((BAR / 'recipes.json').read_text())
-known = set(book['checked']) | {r['video'] for r in book['shorts']}
+known = set(book['checked']) | {r['video'] for r in book['classics'] + book['shorts'] if 'video' in r}
 feed = f'https://www.youtube.com/feeds/videos.xml?channel_id={book["source"]["channelId"]}'
 root = ET.fromstring(urllib.request.urlopen(feed, timeout=30).read())
 

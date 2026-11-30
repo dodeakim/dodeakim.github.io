@@ -13,7 +13,8 @@
 - A bottle satisfies its own type and every parent: `bourbon` → `american-whiskey` → `whisky`.
 - `need` in a recipe can be a list, meaning any of them: `"need": ["dark-rum", "aged-rum"]`.
 - A shelf line with a type that is not in `ingredients.json` shows in red on the page.
-- `base` (Whisky, Gin, Rum, Tequila, Vodka, Liqueur, Wine, Beer, Soju, Shochu) is the category the drink is listed
+- A classic with a Short on the channel uses the channel's version and carries its `video` link.
+- `base` (Whisky, Gin, Rum, Tequila, Vodka, Liqueur, Wine, Beer, Soju, Shochu, Tea spirit) is the category the drink is listed
   under and the colour of its dot. Within a category, classics come first, then Shorts (newest first).
 
 New Shorts: `python3 bar/tools/new_shorts.py` prints the Shorts in the channel feed (latest 15) that are not in

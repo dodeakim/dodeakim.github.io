@@ -29,13 +29,13 @@ Arran Sherry Cask Cask Strength | scotch
 Tamnavulin | scotch
 
 [Spirits]
-Vodka | vodka
+Smirnoff Red | vodka
 José Cuervo Gold | tequila
 Bacardí White | white-rum
 Bacardí 6 Year | aged-rum
 Ron Diaz 151 | overproof-rum
 Gordon's Gin | gin
-Tanqueray | gin
+Tanqueray London Dry Gin | gin
 
 [Liqueurs]
 Jack Daniel's Tennessee Apple | apple-liqueur

@@ -5,7 +5,12 @@
     "url": "https://www.youtube.com/@%EC%96%B4%EC%BF%A0%EC%8A%A4%ED%8B%B1%EB%93%9C%EB%A7%81%ED%81%AC",
     "channelId": "UC1FZ59NCoUOpveg6nP6Dm-A"
   },
-  "checked": ["uDTG8X_A2_s", "mR75nEv9xWc", "VFvtiz7xoXM", "vDn3NjeKWRc", "hGFDhY6b-Hg", "i678WWXVXBk"],
+  "checked": [
+    "0A7EfaFZt1E", "G_VlSSqKVWg", "Kop9ogKzHWA", "SW0H7pVfDHg", "VFvtiz7xoXM", "XG0frTsHVD0",
+    "cxr3vki8HJM", "fjaXFQ8E2KM", "hGFDhY6b-Hg", "i678WWXVXBk", "imai_TT7epk", "jN4qrg68WHY",
+    "lyOaRjIT1-4", "mR75nEv9xWc", "ngViynvl8QA", "sjxon1a3fkU", "uDTG8X_A2_s", "vDn3NjeKWRc",
+    "xp-DG_sbLqw"
+  ],
 
   "classics": [
     { "name": "Old Fashioned", "base": "Whisky", "glass": "Rocks",
@@ -16,14 +21,14 @@
       ],
       "method": "Muddle sugar with bitters and a splash of water, add whiskey and ice, stir.",
       "garnish": "Orange zest, cherry" },
-    { "name": "Manhattan", "base": "Whisky", "glass": "Coupe",
+    { "name": "Manhattan", "ko": "맨하탄", "video": "a9cxiClYhr0", "base": "Whisky", "glass": "Coupe",
       "items": [
-        { "need": "american-whiskey", "amount": "50 ml", "label": "Rye or bourbon" },
-        { "need": "sweet-vermouth", "amount": "20 ml" },
-        { "need": "bitters", "amount": "1 dash" }
+        { "need": "american-whiskey", "amount": "60 ml", "label": "Rye (or bourbon)" },
+        { "need": "sweet-vermouth", "amount": "25 ml" },
+        { "need": "bitters", "amount": "2 dashes" }
       ],
-      "method": "Stir with ice, strain.",
-      "garnish": "Cherry" },
+      "method": "Rinse a chilled coupe with 3 drops of bitters and rub it with lemon and orange peel. Stir the rest with ice, strain.",
+      "garnish": "Maraschino cherry" },
     { "name": "Whiskey Sour", "base": "Whisky", "glass": "Rocks",
       "items": [
         { "need": "bourbon", "amount": "45 ml" },
@@ -79,7 +84,6 @@
       ],
       "method": "Build over ice, one gentle stir.",
       "garnish": "Lemon zest" },
-
     { "name": "Negroni", "base": "Gin", "glass": "Rocks",
       "items": [
         { "need": "gin", "amount": "30 ml" },
@@ -88,13 +92,13 @@
       ],
       "method": "Stir with ice, strain over ice.",
       "garnish": "Orange slice" },
-    { "name": "Gin & Tonic", "base": "Gin", "glass": "Highball",
+    { "name": "Gin & Tonic", "ko": "진토닉", "video": "1YqGQ8dgPrU", "base": "Gin", "glass": "Highball",
       "items": [
-        { "need": "gin", "amount": "50 ml" },
-        { "need": "tonic-water", "amount": "150 ml" }
+        { "need": "gin", "amount": "1 part" },
+        { "need": "tonic-water", "amount": "3–4 parts" }
       ],
       "method": "Build over ice.",
-      "garnish": "Lime wedge" },
+      "garnish": "Lemon slice" },
     { "name": "Tom Collins", "base": "Gin", "glass": "Highball",
       "items": [
         { "need": "gin", "amount": "45 ml" },
@@ -127,13 +131,13 @@
       ],
       "method": "Shake, strain.",
       "garnish": "Lemon zest" },
-    { "name": "Dry Martini", "base": "Gin", "glass": "Coupe",
+    { "name": "Dry Martini", "ko": "마티니", "video": "1YqGQ8dgPrU", "base": "Gin", "glass": "Martini",
       "items": [
         { "need": "gin", "amount": "60 ml" },
         { "need": "dry-vermouth", "amount": "10 ml" }
       ],
       "method": "Stir with ice, strain.",
-      "garnish": "Olive or lemon zest" },
+      "garnish": "Lemon peel" },
     { "name": "French 75", "base": "Gin", "glass": "Flute",
       "items": [
         { "need": "gin", "amount": "30 ml" },
@@ -142,7 +146,6 @@
         { "need": "sparkling-wine", "amount": "60 ml" }
       ],
       "method": "Shake gin, lemon and sugar, strain, top with sparkling wine." },
-
     { "name": "Daiquiri", "base": "Rum", "glass": "Coupe",
       "items": [
         { "need": "white-rum", "amount": "60 ml" },
@@ -187,7 +190,6 @@
       ],
       "method": "Shake with crushed ice, pour unstrained. Float the overproof rum.",
       "garnish": "Mint sprig, lime shell" },
-
     { "name": "Margarita", "base": "Tequila", "glass": "Coupe",
       "items": [
         { "need": "tequila", "amount": "50 ml" },
@@ -203,7 +205,6 @@
       ],
       "method": "Build tequila and orange juice over ice, pour the grenadine in last so it sinks.",
       "garnish": "Orange slice" },
-
     { "name": "Moscow Mule", "base": "Vodka", "glass": "Mug",
       "items": [
         { "need": "vodka", "amount": "45 ml" },
@@ -268,7 +269,6 @@
       ],
       "method": "Shake hard, strain.",
       "garnish": "3 coffee beans" },
-
     { "name": "Amaretto Sour", "base": "Liqueur", "glass": "Rocks",
       "items": [
         { "need": "amaretto", "amount": "45 ml" },
@@ -454,6 +454,239 @@
         { "need": "matcha", "amount": "1.2 g" }
       ],
       "method": "Shake with ice, double strain, float the cream.",
-      "note": "Cream: whipping cream 60 ml + Nocturne Jeju 20 ml, whipped." }
+      "note": "Cream: whipping cream 60 ml + Nocturne Jeju 20 ml, whipped." },
+    { "name": "Captain Honey", "ko": "캪틴꿀", "video": "7iGGgRCRDQM", "date": "2026-10-30", "base": "Rum", "glass": "Rocks",
+      "items": [
+        { "need": ["aged-rum", "dark-rum"], "amount": "45 ml", "label": "Captain Q (or aged rum)" },
+        { "need": "lime-juice", "amount": "10 ml" },
+        { "need": "honey", "amount": "9 g" },
+        { "need": "hot-water", "amount": "10 ml" }
+      ],
+      "method": "Dissolve the honey in the warm water, add rum and lime, stir, fill with ice.",
+      "garnish": "Lime" },
+    { "name": "Pineapple Rum Punch", "ko": "파인애플 럼 펀치", "video": "7iGGgRCRDQM", "date": "2026-10-30", "base": "Rum", "glass": "Highball",
+      "items": [
+        { "need": ["aged-rum", "dark-rum"], "amount": "45 ml", "label": "Captain Q (or aged rum)" },
+        { "need": "pineapple-juice", "amount": "90 ml" },
+        { "need": "lime-juice", "amount": "10 ml" },
+        { "need": "sugar-syrup", "amount": "1 tsp" }
+      ],
+      "method": "Shake, strain over ice.",
+      "garnish": "Lime" },
+    { "name": "Hot Buttered Rum", "ko": "핫 버터드 럼", "video": "7iGGgRCRDQM", "date": "2026-10-30", "base": "Rum", "glass": "Mug",
+      "items": [
+        { "need": ["aged-rum", "dark-rum"], "amount": "50 ml", "label": "Captain Q (or aged rum)" },
+        { "need": "brown-sugar", "amount": "10 g" },
+        { "need": "hot-water", "amount": "150 ml" },
+        { "need": "butter", "amount": "10 g" }
+      ],
+      "method": "Stir rum and sugar with a pinch of cinnamon and a smaller pinch of nutmeg, then add hot water and butter." },
+    { "name": "Nocturne Milk", "ko": "녹턴 밀크", "video": "JEcV0kO2yxU", "date": "2026-10-28", "base": "Liqueur", "glass": "Rocks",
+      "items": [
+        { "need": "nocturne-jeju", "amount": "30 ml" },
+        { "need": "milk", "amount": "60 ml" }
+      ],
+      "method": "Stir over a large ice cube.",
+      "garnish": "Matcha powder (optional)" },
+    { "name": "Jeju Evergreen", "ko": "제주 조엽수림", "video": "JEcV0kO2yxU", "date": "2026-10-28", "base": "Liqueur", "glass": "Highball",
+      "items": [
+        { "need": "nocturne-jeju", "amount": "45 ml" },
+        { "need": "oolong-tea", "amount": "Top up" }
+      ],
+      "method": "Build over ice." },
+    { "name": "Nocturne Negroni", "ko": "녹턴 네그로니", "video": "JEcV0kO2yxU", "date": "2026-10-28", "base": "Gin", "glass": "Rocks",
+      "items": [
+        { "need": "gin", "amount": "30 ml" },
+        { "need": "nocturne-jeju", "amount": "30 ml" },
+        { "need": "dry-vermouth", "amount": "20 ml" }
+      ],
+      "method": "Stir over a large ice cube.",
+      "garnish": "Lemon peel" },
+    { "name": "Merlot Grapefruit", "ko": "가성비 와인 칵테일", "video": "jj9x1hVLdRs", "date": "2026-10-25", "base": "Wine", "glass": "Rocks",
+      "items": [
+        { "need": "red-wine", "amount": "150 ml", "label": "Merlot" },
+        { "need": "grapefruit-juice", "amount": "45 ml" },
+        { "need": "lime-juice", "amount": "10 ml" },
+        { "need": "sugar-syrup", "amount": "15 ml" }
+      ],
+      "method": "Stir over ice.",
+      "garnish": "Lime" },
+    { "name": "Jack Jeonggwa", "ko": "잭정과", "video": "Awa0LJ--i2E", "date": "2026-10-18", "base": "Whisky", "glass": "Rocks",
+      "items": [
+        { "need": "tennessee-whiskey", "amount": "1 part", "label": "Jack Daniel's" },
+        { "need": "sujeonggwa", "amount": "2–3 parts" },
+        { "need": "lemon-juice", "amount": "5 ml" }
+      ],
+      "method": "Stir over ice.",
+      "garnish": "Lemon" },
+    { "name": "Lynchburg Lemonade", "ko": "린치버그 레모네이드", "video": "Awa0LJ--i2E", "date": "2026-10-18", "base": "Whisky", "glass": "Highball",
+      "items": [
+        { "need": "tennessee-whiskey", "amount": "40 ml", "label": "Jack Daniel's" },
+        { "need": "triple-sec", "amount": "25 ml" },
+        { "need": "lemon-juice", "amount": "25 ml" },
+        { "need": "lemon-lime-soda", "amount": "Top up" }
+      ],
+      "method": "Build over ice.",
+      "garnish": "Lemon" },
+    { "name": "Oi Naengguk", "ko": "오이냉국 칵테일", "video": "1S6CStPGk2o", "date": "2026-10-15", "base": "Vodka", "glass": "Rocks",
+      "items": [
+        { "need": "cucumber-vodka", "amount": "40 ml", "label": "Cucumber vodka (Stoli Cucumber)" },
+        { "need": "gin", "amount": "10 ml" },
+        { "need": "apple-liqueur", "amount": "5 ml", "label": "Apple liqueur" },
+        { "need": "sugar-syrup", "amount": "5 ml" },
+        { "need": "lemon-juice", "amount": "15 ml" },
+        { "need": "vinegar", "amount": "0.4 bar spoon" }
+      ],
+      "method": "Shake, strain.",
+      "garnish": "Cucumber" },
+    { "name": "Buldak Batanga", "ko": "불닭 바탕가", "video": "3BXgm3yq924", "date": "2026-10-13", "base": "Tequila", "glass": "Highball",
+      "items": [
+        { "need": "tequila", "amount": "60 ml", "label": "Reposado tequila" },
+        { "need": "lime-juice", "amount": "15 ml" },
+        { "need": "buldak-sauce", "amount": "3 ml" },
+        { "need": "cola", "amount": "Top up" },
+        { "need": "salt", "amount": "3 pinches" }
+      ],
+      "method": "Rim the glass with flaky salt, fill with ice, add tequila, lime and sauce, stir, top up with Coca-Cola." },
+    { "name": "Skinny Bitch", "ko": "스키니 비치", "video": "IQMMZmYt6Fk", "date": "2026-10-09", "base": "Vodka", "glass": "Highball",
+      "items": [
+        { "need": "vodka", "amount": "45 ml" },
+        { "need": "lime-juice", "amount": "15 ml" },
+        { "need": "bitters", "amount": "2 dashes", "label": "Angostura bitters (optional)" },
+        { "need": "soda-water", "amount": "Top up" }
+      ],
+      "method": "Build over ice.",
+      "garnish": "Lime",
+      "note": "Around 2008 it was often made with diet cola instead of soda." },
+    { "name": "Chacha Martini", "ko": "티 스피릿 칵테일", "video": "KT3iAkN5YuQ", "date": "2026-09-30", "base": "Tea spirit", "glass": "Martini",
+      "items": [
+        { "need": "chacha", "amount": "50 ml" },
+        { "need": "vodka", "amount": "15 ml" },
+        { "need": "elderflower-liqueur", "amount": "7 ml" },
+        { "need": "dry-vermouth", "amount": "15 ml" },
+        { "need": "bitters", "amount": "3 drops", "label": "Woody or cardamom bitters" }
+      ],
+      "method": "Stir with ice, strain.",
+      "garnish": "Lemon peel" },
+    { "name": "Hwayo Ginger Highball", "ko": "화요25 진저 하이볼", "video": "ls7pF4O-8lA", "date": "2026-09-26", "base": "Soju", "glass": "Highball",
+      "items": [
+        { "need": "soju", "amount": "50 ml", "label": "Hwayo 25" },
+        { "need": "lemon-juice", "amount": "5 ml" },
+        { "need": "ginger-ale", "amount": "100 ml" },
+        { "need": "soda-water", "amount": "50 ml" },
+        { "need": "bitters", "amount": "2 dashes" }
+      ],
+      "method": "Build over ice, stir.",
+      "garnish": "Lemon peel" },
+    { "name": "Baekje Soju Daisy", "ko": "백제소주 데이지", "video": "ls7pF4O-8lA", "date": "2026-09-26", "base": "Soju", "glass": "Rocks",
+      "items": [
+        { "need": "soju", "amount": "45 ml", "label": "Baekje Soju 45" },
+        { "need": "triple-sec", "amount": "10 ml" },
+        { "need": "lemon-juice", "amount": "20 ml" },
+        { "need": "grenadine", "amount": "5 ml" },
+        { "need": "soda-water", "amount": "20 ml" }
+      ],
+      "method": "Shake, strain over a large ice cube, top with soda.",
+      "garnish": "Orange peel" },
+    { "name": "Galbae Sujeonggwa Highball", "ko": "갈배 수정과 하이볼", "video": "sXpNATEjRLA", "date": "2026-09-24", "base": "Soju", "glass": "Highball",
+      "items": [
+        { "need": "soju", "amount": "50 ml", "label": "Hwayo 25" },
+        { "need": "pear-juice", "amount": "60 ml" },
+        { "need": "sujeonggwa", "amount": "30 ml" },
+        { "need": "lemon-juice", "amount": "5 ml" },
+        { "need": "soda-water", "amount": "60 ml" }
+      ],
+      "method": "Stir over ice, top with soda.",
+      "garnish": "Pear slice" },
+    { "name": "Galbae Sujeonggwa Sour", "ko": "갈배 수정과 사워", "video": "sXpNATEjRLA", "date": "2026-09-24", "base": "Soju", "glass": "Coupe",
+      "items": [
+        { "need": "soju", "amount": "40 ml", "label": "Hwayo 41" },
+        { "need": "pear-juice", "amount": "30 ml" },
+        { "need": "sujeonggwa", "amount": "15 ml" },
+        { "need": "lemon-juice", "amount": "10 ml" },
+        { "need": "sugar-syrup", "amount": "5 ml" }
+      ],
+      "method": "Shake, strain.",
+      "garnish": "Pear slice" },
+    { "name": "Donghae", "ko": "동해", "video": "4GW-uqe4N3Y", "date": "2026-09-21", "base": "Liqueur", "glass": "Rocks",
+      "items": [
+        { "need": "peach-liqueur", "amount": "15 ml" },
+        { "need": "coconut-liqueur", "amount": "15 ml" },
+        { "need": "banana-liqueur", "amount": "15 ml" },
+        { "need": "blue-curacao", "amount": "15 ml" },
+        { "need": "lime-juice", "amount": "15 ml" },
+        { "need": "lemon-juice", "amount": "7.5 ml" },
+        { "need": "sugar-syrup", "amount": "7.5 ml" }
+      ],
+      "method": "Shake, strain over ice.",
+      "garnish": "Lemon wheel, cherry, mint",
+      "note": "Lemon and sugar can be swapped for 15 ml sweet & sour mix." },
+    { "name": "Tajín Mezcal Margarita", "ko": "타힌 메즈칼 마가리타", "video": "QLbUmtMogGU", "date": "2026-09-16", "base": "Tequila", "glass": "Rocks",
+      "items": [
+        { "need": "mezcal", "amount": "45 ml" },
+        { "need": "triple-sec", "amount": "22.5 ml" },
+        { "need": "lime-juice", "amount": "22.5 ml" },
+        { "need": "orange-juice", "amount": "15 ml" },
+        { "need": "agave-syrup", "amount": "5 ml" },
+        { "need": "bitters", "amount": "2 dashes" },
+        { "need": "salt", "amount": "¼ pinch" }
+      ],
+      "method": "Shake, strain over ice into a Tajín-rimmed glass.",
+      "garnish": "Lime" },
+    { "name": "Suffering Bastard", "ko": "서퍼링 바스타드", "video": "egF974eYR8c", "date": "2026-09-14", "base": "Gin", "glass": "Highball",
+      "items": [
+        { "need": "brandy", "amount": "30 ml", "label": "Cognac or brandy" },
+        { "need": "gin", "amount": "30 ml" },
+        { "need": "lime-juice", "amount": "15 ml" },
+        { "need": "bitters", "amount": "2 dashes" },
+        { "need": "ginger-beer", "amount": "Top up" }
+      ],
+      "method": "Shake, strain over ice, top with ginger beer.",
+      "garnish": "Lime, mint, orange" },
+    { "name": "Black Sugar Chacha Milk Tea", "ko": "흑당 차차 밀크티", "video": "0pneuCGh_lI", "date": "2026-09-11", "base": "Tea spirit", "glass": "Highball",
+      "items": [
+        { "need": "chacha", "amount": "40 ml" },
+        { "need": "black-sugar-syrup", "amount": "15 ml" },
+        { "need": "milk", "amount": "180 ml" },
+        { "need": "salt", "amount": "½ pinch" }
+      ],
+      "method": "Build over ice, stir." },
+    { "name": "Green Apple Highball", "ko": "청사과 하이볼", "video": "B0-lIU4Xyy8", "date": "2026-09-07", "base": "Liqueur", "glass": "Highball",
+      "items": [
+        { "need": "apple-liqueur", "amount": "2 parts", "label": "Green apple liqueur" },
+        { "need": "tonic-water", "amount": "5 parts" }
+      ],
+      "method": "Build over ice.",
+      "garnish": "Apple" },
+    { "name": "Kalimotxo", "ko": "칼리모초", "video": "CZufWBP9E08", "date": "2026-09-06", "base": "Wine", "glass": "Highball",
+      "items": [
+        { "need": "red-wine", "amount": "1 part" },
+        { "need": "cola", "amount": "1 part" }
+      ],
+      "method": "Build over ice.",
+      "garnish": "Lemon or lime" },
+    { "name": "Green Apple Martini", "ko": "청사과 마티니", "video": "hDigUb17CKE", "date": "2026-09-04", "base": "Vodka", "glass": "Martini",
+      "items": [
+        { "need": "vodka", "amount": "45 ml" },
+        { "need": "apple-liqueur", "amount": "20 ml", "label": "Green apple liqueur" },
+        { "need": "lemon-juice", "amount": "10 ml" },
+        { "need": "sugar-syrup", "amount": "1 tsp" }
+      ],
+      "method": "Torch 4 thin sugared green-apple slices, cool, lightly muddle with the vodka, add the rest, shake with ice, double strain." },
+    { "name": "Corona Long Island", "ko": "한방에 보내버리는 맥주", "video": "6nFUon0ZDJ4", "date": "2026-09-01", "base": "Beer", "glass": "Bottle",
+      "items": [
+        { "need": "lager", "amount": "½ bottle", "label": "Corona, half drunk" },
+        { "need": "gin", "amount": "15 ml" },
+        { "need": "vodka", "amount": "15 ml" },
+        { "need": "tequila", "amount": "15 ml", "label": "Silver tequila" },
+        { "need": "white-rum", "amount": "15 ml" },
+        { "need": "blue-curacao", "amount": "15 ml" },
+        { "need": "lime-juice", "amount": "½ lime" },
+        { "need": "lemon-juice", "amount": "½ lemon" },
+        { "need": "sugar-syrup", "amount": "10 ml" }
+      ],
+      "method": "Pour everything into the half-empty bottle, cover and turn over to mix.",
+      "garnish": "Lemon",
+      "note": "Cut or skip the tequila if it is too strong." }
   ]
 }

@@ -114,6 +114,7 @@
   [data-base="Beer"]    { --base: #e0aa22; }
   [data-base="Soju"]    { --base: #2fb3a3; }
   [data-base="Shochu"]  { --base: #8b95a1; }
+  [data-base="Tea spirit"] { --base: #6f8f3a; }
 
   /* ---------- shelf ---------- */
   .shelf { display: grid; gap: 34px 44px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
@@ -242,7 +243,7 @@
   }
 
   // 카테고리(base) 순서. 여기 없는 base는 뒤에 붙는다.
-  const BASES = ['Whisky', 'Gin', 'Rum', 'Tequila', 'Vodka', 'Liqueur', 'Wine', 'Beer', 'Soju', 'Shochu'];
+  const BASES = ['Whisky', 'Gin', 'Rum', 'Tequila', 'Vodka', 'Liqueur', 'Wine', 'Beer', 'Soju', 'Shochu', 'Tea spirit'];
 
   function start([shelfText, types, book]) {
     const bottles = parseShelf(shelfText);
