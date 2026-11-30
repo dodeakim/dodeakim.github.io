@@ -5,7 +5,7 @@
 | file | what it is | when to edit |
 |---|---|---|
 | `shelf.txt` | my bottles, one per line: `Name | type` | bought or finished a bottle |
-| `recipes.json` | `classics` (shown first, in file order) and `shorts` (recipes from the Shorts of 어쿠스틱 드링크) | new recipes |
+| `recipes.json` | recipes from the Shorts of 어쿠스틱 드링크: `classics` (the channel's versions of classic cocktails, shown first) and `shorts` | new recipes |
 | `ingredients.json` | ingredient types (`is` = parent type, `buy` = mixer) | a recipe needs a type that is not there yet |
 
 - The page shows only drinks whose every alcohol is on the shelf; mixers (`"buy": true`) are assumed bought.

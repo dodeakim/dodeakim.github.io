@@ -333,10 +333,12 @@
     }).join('');
   }
 
+  // no-cache: always revalidate (a 304 when unchanged), so an update shows up on the next visit
+  const get = f => fetch(f, { cache: 'no-cache' });
   Promise.all([
-    fetch('shelf.txt').then(r => r.text()),
-    fetch('ingredients.json').then(r => r.json()),
-    fetch('recipes.json').then(r => r.json()),
+    get('shelf.txt').then(r => r.text()),
+    get('ingredients.json').then(r => r.json()),
+    get('recipes.json').then(r => r.json()),
   ]).then(start).catch(err => {
     document.getElementById('drinks').innerHTML =
       `<p class="empty">Could not load the bar data (${esc(err.message)}). ` +
