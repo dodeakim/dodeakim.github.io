@@ -77,8 +77,15 @@
   "matcha":             { "label": "Matcha powder", "buy": true },
   "hot-water":          { "label": "Hot water", "buy": true },
   "sugar-syrup":        { "label": "Sugar syrup", "buy": true },
-  "honey-syrup":        { "label": "Honey syrup (honey 1 : water 1)", "buy": true },
+  "honey-syrup":        { "label": "Honey syrup", "buy": true },
   "grenadine":          { "label": "Grenadine", "buy": true },
+  "sweet-and-sour":     { "label": "Sweet & sour mix", "buy": true },
   "bitters":            { "label": "Angostura bitters", "buy": true },
-  "salt":               { "label": "Flaky salt", "buy": true }
+  "salt":               { "label": "Flaky salt", "buy": true },
+  "egg-white":          { "label": "Egg white", "buy": true },
+  "ginger":             { "label": "Fresh ginger", "buy": true },
+  "mint":               { "label": "Mint", "buy": true },
+  "orgeat":             { "label": "Orgeat", "buy": true },
+  "coconut-cream":      { "label": "Coconut cream", "buy": true },
+  "lychee-syrup":       { "label": "Lychee syrup", "buy": true }
 }

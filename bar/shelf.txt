@@ -57,3 +57,4 @@ Schnapps | schnapps
 [Syrups]
 Grenadine | grenadine
 Marie Brizard Cane Sugar Syrup | sugar-syrup
+Sweet & Sour Mix | sweet-and-sour
