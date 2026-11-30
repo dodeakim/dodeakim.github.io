@@ -60,7 +60,6 @@ a:hover { text-decoration: underline; }
 /* a group's links sit indented on a thin guide line under its label */
 .sidebar .nav-label + ul { margin-left: 1px; padding-left: 12px; border-left: 1px solid var(--line); }
 .sidebar .nav-label + ul a { margin-left: 0; }
-.sidebar .nav-solo { margin-top: 34px; }
 .sidebar nav a {
   display: block; padding: 7px 10px; margin-left: -10px; border-radius: 8px;
   font-size: 15px; color: var(--fg); opacity: .72;
@@ -99,7 +98,6 @@ a:hover { text-decoration: underline; }
   .sidebar nav::-webkit-scrollbar { display: none; }
   .sidebar .nav-label { display: none; }
   .sidebar .nav-label + ul { margin-left: 0; padding-left: 0; border-left: 0; }
-  .sidebar .nav-solo { margin-top: 0; }
   .sidebar nav ul { flex-direction: row; gap: 6px; }
   .sidebar nav a { font-size: 13px; padding: 6px 9px; margin-left: 0; white-space: nowrap; }
   .sidebar .social { display: none; }
