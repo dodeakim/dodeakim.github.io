@@ -54,7 +54,16 @@
   .group-head .dot { width: 9px; height: 9px; }
   .group-head h3 { margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.015em; }
   .group-head .count { color: var(--muted); font-size: 17px; font-variant-numeric: tabular-nums; }
+  .group-head .by { color: var(--muted); font-size: 13px; }
   .drinks { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+
+  /* popular: rank number in the card corner */
+  .drink .rank {
+    position: absolute; top: 12px; right: 18px;
+    font-size: 40px; font-weight: 700; line-height: 1; letter-spacing: -0.03em;
+    color: var(--base, var(--muted)); opacity: .22; font-variant-numeric: tabular-nums;
+  }
+  .drink.ranked .eyebrow .aside { margin-right: 44px; }
   .empty { margin-top: 48px; color: var(--muted); }
   .credit { margin: 44px 0 0; font-size: 13px; color: var(--muted); }
 
@@ -114,7 +123,9 @@
   [data-base="Beer"]    { --base: #e0aa22; }
   [data-base="Soju"]    { --base: #2fb3a3; }
   [data-base="Shochu"]  { --base: #8b95a1; }
-  [data-base="Tea spirit"] { --base: #6f8f3a; }
+  [data-base="Brandy"]  { --base: #b5651d; }
+  [data-base="Makgeolli"] { --base: #b9a98a; }
+  [data-base="Sake"]    { --base: #7e9cc0; }
 
   /* ---------- shelf ---------- */
   .shelf { display: grid; gap: 34px 44px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
@@ -228,12 +239,16 @@
     return rows ? `<div class="pop"><p>From my shelf</p><dl>${rows}</dl></div>` : '';
   }
 
-  function card(r) {
+  const views = n => n >= 1e6 ? `${+(n / 1e6).toFixed(n < 1e7 ? 1 : 0)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}K` : `${n}`;
+
+  function card(r, rank) {
     const aside = r.video
-      ? `<a class="aside" href="https://www.youtube.com/shorts/${encodeURIComponent(r.video)}">Short &#8599;</a>` : '';
+      ? `<a class="aside" href="https://www.youtube.com/shorts/${encodeURIComponent(r.video)}">` +
+        `${r.views ? `${views(r.views)} views` : 'Short'} &#8599;</a>` : '';
     const how = [r.method, r.garnish && `Garnish: ${r.garnish}.`, r.note].filter(Boolean).join(' ');
     return `
-      <article class="drink" data-base="${esc(r.base)}" tabindex="0">
+      <article class="drink${rank ? ' ranked' : ''}" data-base="${esc(r.base)}" tabindex="0">
+        ${rank ? `<span class="rank" aria-label="Rank ${rank}">${rank}</span>` : ''}
         <div class="eyebrow"><span class="dot"></span>${esc(r.glass)}${aside}</div>
         <h4>${esc(r.name)}${r.ko ? `<span class="ko" lang="ko">${esc(r.ko)}</span>` : ''}</h4>
         <ul class="items">${r.items.map(item).join('')}</ul>
@@ -243,14 +258,18 @@
   }
 
   // 카테고리(base) 순서. 여기 없는 base는 뒤에 붙는다.
-  const BASES = ['Whisky', 'Gin', 'Rum', 'Tequila', 'Vodka', 'Liqueur', 'Wine', 'Beer', 'Soju', 'Shochu', 'Tea spirit'];
+  const BASES = ['Whisky', 'Gin', 'Rum', 'Tequila', 'Vodka', 'Brandy', 'Liqueur', 'Wine', 'Beer', 'Soju', 'Shochu',
+                 'Makgeolli', 'Sake'];
 
   function start([shelfText, types, book]) {
     const bottles = parseShelf(shelfText);
     // 선반에 있는 술로만 만들 수 있는 것만 보인다 (음료·시럽은 산다고 본다).
-    // 카테고리 안에서는 클래식(파일 순서)이 먼저, 그다음 Shorts(최신순).
-    const drinks = [...book.classics, ...[...book.shorts].sort((a, b) => b.date.localeCompare(a.date))]
+    // 카테고리 안에서는 클래식이 먼저, 그다음 Shorts. 둘 다 채널 조회수 순 (조회수 없으면 파일 순서).
+    const byViews = list => list.map((r, i) => ({ r, i }))
+      .sort((a, b) => (b.r.views || 0) - (a.r.views || 0) || a.i - b.i).map(x => x.r);
+    const drinks = [...byViews(book.classics), ...byViews(book.shorts)]
       .map(r => evaluate(r, types, bottles)).filter(r => r.missing === 0);
+    const popular = drinks.filter(r => r.views).sort((a, b) => b.views - a.views).slice(0, 8);
     const bases = drinks.map(r => r.base);
     const cats = [...BASES.filter(b => bases.includes(b)), ...new Set(bases.filter(b => !BASES.includes(b)))];
     const search = document.getElementById('search');
@@ -279,11 +298,14 @@
         c.classList.toggle('zero', n === 0);
         c.setAttribute('aria-pressed', String(c.dataset.cat === cat));
       });
-      const html = cats.filter(c => cat === 'All' || c === cat).map(c => {
+      const top = cat === 'All' && !q && popular.length
+        ? `<div class="group-head"><h3>Popular</h3><span class="by">by Shorts views</span></div>` +
+          `<div class="drinks">${popular.map((r, i) => card(r, i + 1)).join('')}</div>` : '';
+      const html = top + cats.filter(c => cat === 'All' || c === cat).map(c => {
         const list = shown.filter(r => r.base === c);
         if (!list.length) return '';
         return `<div class="group-head" data-base="${esc(c)}"><span class="dot"></span><h3>${esc(c)}</h3>` +
-               `<span class="count">${list.length}</span></div><div class="drinks">${list.map(card).join('')}</div>`;
+               `<span class="count">${list.length}</span></div><div class="drinks">${list.map(r => card(r)).join('')}</div>`;
       }).join('');
       document.getElementById('drinks').innerHTML = html || '<p class="empty">No drinks match.</p>';
     }

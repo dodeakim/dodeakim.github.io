@@ -14,8 +14,11 @@
 - `need` in a recipe can be a list, meaning any of them: `"need": ["dark-rum", "aged-rum"]`.
 - A shelf line with a type that is not in `ingredients.json` shows in red on the page.
 - A classic with a Short on the channel uses the channel's version and carries its `video` link.
-- `base` (Whisky, Gin, Rum, Tequila, Vodka, Liqueur, Wine, Beer, Soju, Shochu, Tea spirit) is the category the drink is listed
-  under and the colour of its dot. Within a category, classics come first, then Shorts (newest first).
+- `base` (Whisky, Gin, Rum, Tequila, Vodka, Brandy, Liqueur, Wine, Beer, Soju, Shochu, Makgeolli, Sake) is the category the
+  drink is listed under and the colour of its dot. Within a category, classics come first, then Shorts; both by `views`.
+- `views` is the Short's view count on the channel; the top 8 makeable drinks by views form the Popular row.
+- Left out on purpose: names with profanity, and recipes that need a specific product not on the shelf
+  (no stand-ins). Brand names of a generic category map to the category (Grey Goose -> vodka).
 
 New Shorts: `python3 bar/tools/new_shorts.py` prints the Shorts in the channel feed (latest 15) that are not in
 `recipes.json` yet, with their description. Add the recipes to `shorts`, and put the ids of Shorts without a recipe
