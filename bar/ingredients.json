@@ -38,6 +38,7 @@
   "amaretto":           { "label": "Amaretto" },
   "honey-liqueur":      { "label": "Honey liqueur" },
   "apple-liqueur":      { "label": "Apple liqueur" },
+  "green-apple-liqueur":{ "label": "Green apple liqueur", "is": "apple-liqueur" },
   "schnapps":           { "label": "Schnapps" },
   "coffee-liqueur":     { "label": "Coffee liqueur" },
   "licor-43":           { "label": "Licor 43" },

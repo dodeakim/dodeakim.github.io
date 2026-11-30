@@ -1,14 +1,15 @@
 {
-  "_help": "classics = standard specs, shown first in this order. shorts = recipes from the channel's Shorts (newest first). need = ingredient type id(s) from ingredients.json (a list means any of them). base = the dot and label on the card. checked = Shorts looked at that have no recipe in their description.",
+  "_help": "classics = standard specs, shown first in this order. shorts = recipes from the channel's Shorts (newest first). need = ingredient type id(s) from ingredients.json (a list means any of them). base = the dot and label on the card. checked = Shorts already looked at that are not on the page (no recipe, or left out on purpose).",
   "source": {
     "name": "어쿠스틱 드링크",
     "url": "https://www.youtube.com/@%EC%96%B4%EC%BF%A0%EC%8A%A4%ED%8B%B1%EB%93%9C%EB%A7%81%ED%81%AC",
     "channelId": "UC1FZ59NCoUOpveg6nP6Dm-A"
   },
   "checked": [
-    "0A7EfaFZt1E", "G_VlSSqKVWg", "Kop9ogKzHWA", "SW0H7pVfDHg", "VFvtiz7xoXM", "XG0frTsHVD0",
-    "cxr3vki8HJM", "fjaXFQ8E2KM", "hGFDhY6b-Hg", "i678WWXVXBk", "imai_TT7epk", "jN4qrg68WHY",
-    "lyOaRjIT1-4", "mR75nEv9xWc", "ngViynvl8QA", "sjxon1a3fkU", "uDTG8X_A2_s", "vDn3NjeKWRc",
+    "0A7EfaFZt1E", "1S6CStPGk2o", "4mT_x3TgPQA", "7iGGgRCRDQM", "G_VlSSqKVWg", "IQMMZmYt6Fk",
+    "Kop9ogKzHWA", "SW0H7pVfDHg", "VFvtiz7xoXM", "XG0frTsHVD0", "cxr3vki8HJM", "egF974eYR8c",
+    "fjaXFQ8E2KM", "hGFDhY6b-Hg", "i678WWXVXBk", "imai_TT7epk", "jN4qrg68WHY", "lyOaRjIT1-4",
+    "mR75nEv9xWc", "ngViynvl8QA", "sjxon1a3fkU", "uDTG8X_A2_s", "vDn3NjeKWRc", "x0Mj0lxrhsA",
     "xp-DG_sbLqw"
   ],
 
@@ -329,21 +330,6 @@
       ],
       "method": "Into a frozen glass, tilted, pour slowly.",
       "note": "Non-alcoholic lager works too." },
-    { "name": "Korean Hot Toddy", "ko": "코리안 핫 토디", "video": "x0Mj0lxrhsA", "date": "2026-11-28", "base": "Liqueur", "glass": "Mug",
-      "items": [
-        { "need": "honey-liqueur", "amount": "45 ml" },
-        { "need": "lemon-juice", "amount": "10 ml" },
-        { "need": "hot-water", "amount": "90 ml" }
-      ],
-      "method": "Stir with a cinnamon stick.",
-      "garnish": "Lemon slice with 3 cloves, star anise",
-      "note": "The Short uses Nagwa Honey." },
-    { "name": "Honey & Tonic", "ko": "나과 토닉", "video": "x0Mj0lxrhsA", "date": "2026-11-28", "base": "Liqueur", "glass": "Rocks",
-      "items": [
-        { "need": "honey-liqueur", "amount": "1 part" },
-        { "need": "tonic-water", "amount": "3 parts" }
-      ],
-      "method": "Build over ice." },
     { "name": "Hwayo Tonic", "ko": "화요토닉", "video": "8C3zGN5s3wA", "date": "2026-11-26", "base": "Soju", "glass": "Rocks",
       "items": [
         { "need": "soju", "amount": "1 part", "label": "Hwayo" },
@@ -446,41 +432,6 @@
       ],
       "method": "Build over ice.",
       "garnish": "Lemon and orange slices" },
-    { "name": "Matcha Cream", "ko": "말차 크림 디저트 칵테일", "video": "4mT_x3TgPQA", "date": "2026-11-01", "base": "Liqueur", "glass": "Coupe",
-      "items": [
-        { "need": "nocturne-jeju", "amount": "45 ml" },
-        { "need": "vanilla-vodka", "amount": "15 ml" },
-        { "need": "oat-milk", "amount": "45 ml" },
-        { "need": "matcha", "amount": "1.2 g" }
-      ],
-      "method": "Shake with ice, double strain, float the cream.",
-      "note": "Cream: whipping cream 60 ml + Nocturne Jeju 20 ml, whipped." },
-    { "name": "Captain Honey", "ko": "캪틴꿀", "video": "7iGGgRCRDQM", "date": "2026-10-30", "base": "Rum", "glass": "Rocks",
-      "items": [
-        { "need": ["aged-rum", "dark-rum"], "amount": "45 ml", "label": "Captain Q (or aged rum)" },
-        { "need": "lime-juice", "amount": "10 ml" },
-        { "need": "honey", "amount": "9 g" },
-        { "need": "hot-water", "amount": "10 ml" }
-      ],
-      "method": "Dissolve the honey in the warm water, add rum and lime, stir, fill with ice.",
-      "garnish": "Lime" },
-    { "name": "Pineapple Rum Punch", "ko": "파인애플 럼 펀치", "video": "7iGGgRCRDQM", "date": "2026-10-30", "base": "Rum", "glass": "Highball",
-      "items": [
-        { "need": ["aged-rum", "dark-rum"], "amount": "45 ml", "label": "Captain Q (or aged rum)" },
-        { "need": "pineapple-juice", "amount": "90 ml" },
-        { "need": "lime-juice", "amount": "10 ml" },
-        { "need": "sugar-syrup", "amount": "1 tsp" }
-      ],
-      "method": "Shake, strain over ice.",
-      "garnish": "Lime" },
-    { "name": "Hot Buttered Rum", "ko": "핫 버터드 럼", "video": "7iGGgRCRDQM", "date": "2026-10-30", "base": "Rum", "glass": "Mug",
-      "items": [
-        { "need": ["aged-rum", "dark-rum"], "amount": "50 ml", "label": "Captain Q (or aged rum)" },
-        { "need": "brown-sugar", "amount": "10 g" },
-        { "need": "hot-water", "amount": "150 ml" },
-        { "need": "butter", "amount": "10 g" }
-      ],
-      "method": "Stir rum and sugar with a pinch of cinnamon and a smaller pinch of nutmeg, then add hot water and butter." },
     { "name": "Nocturne Milk", "ko": "녹턴 밀크", "video": "JEcV0kO2yxU", "date": "2026-10-28", "base": "Liqueur", "glass": "Rocks",
       "items": [
         { "need": "nocturne-jeju", "amount": "30 ml" },
@@ -528,17 +479,6 @@
       ],
       "method": "Build over ice.",
       "garnish": "Lemon" },
-    { "name": "Oi Naengguk", "ko": "오이냉국 칵테일", "video": "1S6CStPGk2o", "date": "2026-10-15", "base": "Vodka", "glass": "Rocks",
-      "items": [
-        { "need": "cucumber-vodka", "amount": "40 ml", "label": "Cucumber vodka (Stoli Cucumber)" },
-        { "need": "gin", "amount": "10 ml" },
-        { "need": "apple-liqueur", "amount": "5 ml", "label": "Apple liqueur" },
-        { "need": "sugar-syrup", "amount": "5 ml" },
-        { "need": "lemon-juice", "amount": "15 ml" },
-        { "need": "vinegar", "amount": "0.4 bar spoon" }
-      ],
-      "method": "Shake, strain.",
-      "garnish": "Cucumber" },
     { "name": "Buldak Batanga", "ko": "불닭 바탕가", "video": "3BXgm3yq924", "date": "2026-10-13", "base": "Tequila", "glass": "Highball",
       "items": [
         { "need": "tequila", "amount": "60 ml", "label": "Reposado tequila" },
@@ -548,16 +488,6 @@
         { "need": "salt", "amount": "3 pinches" }
       ],
       "method": "Rim the glass with flaky salt, fill with ice, add tequila, lime and sauce, stir, top up with Coca-Cola." },
-    { "name": "Skinny Bitch", "ko": "스키니 비치", "video": "IQMMZmYt6Fk", "date": "2026-10-09", "base": "Vodka", "glass": "Highball",
-      "items": [
-        { "need": "vodka", "amount": "45 ml" },
-        { "need": "lime-juice", "amount": "15 ml" },
-        { "need": "bitters", "amount": "2 dashes", "label": "Angostura bitters (optional)" },
-        { "need": "soda-water", "amount": "Top up" }
-      ],
-      "method": "Build over ice.",
-      "garnish": "Lime",
-      "note": "Around 2008 it was often made with diet cola instead of soda." },
     { "name": "Chacha Martini", "ko": "티 스피릿 칵테일", "video": "KT3iAkN5YuQ", "date": "2026-09-30", "base": "Tea spirit", "glass": "Martini",
       "items": [
         { "need": "chacha", "amount": "50 ml" },
@@ -633,16 +563,6 @@
       ],
       "method": "Shake, strain over ice into a Tajín-rimmed glass.",
       "garnish": "Lime" },
-    { "name": "Suffering Bastard", "ko": "서퍼링 바스타드", "video": "egF974eYR8c", "date": "2026-09-14", "base": "Gin", "glass": "Highball",
-      "items": [
-        { "need": "brandy", "amount": "30 ml", "label": "Cognac or brandy" },
-        { "need": "gin", "amount": "30 ml" },
-        { "need": "lime-juice", "amount": "15 ml" },
-        { "need": "bitters", "amount": "2 dashes" },
-        { "need": "ginger-beer", "amount": "Top up" }
-      ],
-      "method": "Shake, strain over ice, top with ginger beer.",
-      "garnish": "Lime, mint, orange" },
     { "name": "Black Sugar Chacha Milk Tea", "ko": "흑당 차차 밀크티", "video": "0pneuCGh_lI", "date": "2026-09-11", "base": "Tea spirit", "glass": "Highball",
       "items": [
         { "need": "chacha", "amount": "40 ml" },
@@ -653,7 +573,7 @@
       "method": "Build over ice, stir." },
     { "name": "Green Apple Highball", "ko": "청사과 하이볼", "video": "B0-lIU4Xyy8", "date": "2026-09-07", "base": "Liqueur", "glass": "Highball",
       "items": [
-        { "need": "apple-liqueur", "amount": "2 parts", "label": "Green apple liqueur" },
+        { "need": "green-apple-liqueur", "amount": "2 parts" },
         { "need": "tonic-water", "amount": "5 parts" }
       ],
       "method": "Build over ice.",
@@ -668,7 +588,7 @@
     { "name": "Green Apple Martini", "ko": "청사과 마티니", "video": "hDigUb17CKE", "date": "2026-09-04", "base": "Vodka", "glass": "Martini",
       "items": [
         { "need": "vodka", "amount": "45 ml" },
-        { "need": "apple-liqueur", "amount": "20 ml", "label": "Green apple liqueur" },
+        { "need": "green-apple-liqueur", "amount": "20 ml" },
         { "need": "lemon-juice", "amount": "10 ml" },
         { "need": "sugar-syrup", "amount": "1 tsp" }
       ],
