@@ -54,7 +54,8 @@ Disaronno | amaretto
 Honey Liqueur | honey-liqueur
 Schnapps | schnapps
 
-[Syrups]
+[Syrups & Bitters]
+Angostura Bitters | bitters
 Grenadine | grenadine
 Marie Brizard Cane Sugar Syrup | sugar-syrup
 Sweet & Sour Mix | sweet-and-sour

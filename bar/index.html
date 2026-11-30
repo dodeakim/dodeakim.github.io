@@ -9,9 +9,9 @@
 <title>Home Bar — Doyeon Kim</title>
 <link rel="stylesheet" href="../site.css">
 <style>
-  :root { --ok: #248a3d; --bad: #d70015; }
+  :root { --bad: #d70015; --pop: var(--card); }
   @media (prefers-color-scheme: dark) {
-    :root { --ok: #30d158; --bad: #ff6961; }
+    :root { --bad: #ff6961; --pop: #2c2c2e; }
   }
   .sidebar a.brand:hover { text-decoration: none; }
 
@@ -60,6 +60,7 @@
 
   /* ---------- drink card ---------- */
   .drink {
+    position: relative;
     display: flex; flex-direction: column; gap: 12px;
     padding: 20px 22px 18px; border-radius: 16px;
     background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow);
@@ -80,6 +81,27 @@
   .items li { display: grid; grid-template-columns: 62px 1fr; gap: 10px; font-size: 14.5px; line-height: 1.45; }
   .items .amt { color: var(--muted); font-variant-numeric: tabular-nums; }
   .how { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--muted); }
+  .drink:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+
+  /* hover (or tap) a card: which of my bottles fit each ingredient */
+  .drink:hover, .drink:focus-within { z-index: 3; }
+  .pop {
+    position: absolute; left: 10px; right: 10px; top: calc(100% - 8px); z-index: 4;
+    padding: 12px 14px; border-radius: 12px;
+    background: var(--pop); border: 1px solid var(--line);
+    box-shadow: 0 14px 36px rgba(0,0,0,.18);
+    opacity: 0; visibility: hidden; transform: translateY(-4px); pointer-events: none;
+    transition: opacity .15s ease, transform .15s ease, visibility .15s;
+  }
+  .drink:hover .pop, .drink:focus-within .pop { opacity: 1; visibility: visible; transform: none; }
+  .pop p {
+    margin: 0 0 8px; font-size: 11.5px; font-weight: 600; letter-spacing: .07em;
+    text-transform: uppercase; color: var(--muted);
+  }
+  .pop dl { margin: 0; display: grid; gap: 7px; }
+  .pop dt { font-size: 12.5px; color: var(--muted); }
+  .pop dd { margin: 1px 0 0; font-size: 13.5px; line-height: 1.4; }
+  @media (prefers-reduced-motion: reduce) { .pop, .drink { transition: none; } }
 
   /* base spirit colours (card, chip and heading dots) */
   [data-base="Whisky"]  { --base: #c98a1c; }
@@ -187,18 +209,22 @@
     const items = recipe.items.map(it => {
       const needs = [].concat(it.need);
       const label = it.label || needs.map(n => types[n]?.label || n).join(' or ');
-      if (needs.some(n => types[n]?.buy)) return { ...it, label, state: 'buy', bottles: [] };
       const have = bottles.filter(b => needs.some(n => lineage(types, b.type).includes(n)));
+      if (needs.some(n => types[n]?.buy)) return { ...it, label, state: 'buy', bottles: have };
       return { ...it, label, state: have.length ? 'have' : 'missing', bottles: have };
     });
     return { ...recipe, items, missing: items.filter(i => i.state === 'missing').length };
   }
 
-  // 쓸 수 있는 병은 마우스를 올리면 보인다 (카드는 깔끔하게).
   function item(i) {
-    const tip = i.bottles.map(b => b.name).join(', ');
-    return `<li><span class="amt">${esc(i.amount)}</span>` +
-           `<span class="name"${tip ? ` title="${esc(tip)}"` : ''}>${esc(i.label)}</span></li>`;
+    return `<li><span class="amt">${esc(i.amount)}</span><span class="name">${esc(i.label)}</span></li>`;
+  }
+
+  // 카드에 마우스를 올리면(모바일은 탭) 재료마다 쓸 수 있는 내 병 — 상위 type으로 호환되는 병까지 — 이 뜬다.
+  function pop(r) {
+    const rows = r.items.filter(i => i.bottles.length)
+      .map(i => `<dt>${esc(i.label)}</dt><dd>${esc(i.bottles.map(b => b.name).join(', '))}</dd>`).join('');
+    return rows ? `<div class="pop"><p>From my shelf</p><dl>${rows}</dl></div>` : '';
   }
 
   function card(r) {
@@ -206,11 +232,12 @@
       ? `<a class="aside" href="https://www.youtube.com/shorts/${encodeURIComponent(r.video)}">Short &#8599;</a>` : '';
     const how = [r.method, r.garnish && `Garnish: ${r.garnish}.`, r.note].filter(Boolean).join(' ');
     return `
-      <article class="drink" data-base="${esc(r.base)}">
+      <article class="drink" data-base="${esc(r.base)}" tabindex="0">
         <div class="eyebrow"><span class="dot"></span>${esc(r.glass)}${aside}</div>
         <h4>${esc(r.name)}${r.ko ? `<span class="ko" lang="ko">${esc(r.ko)}</span>` : ''}</h4>
         <ul class="items">${r.items.map(item).join('')}</ul>
         ${how ? `<p class="how">${esc(how)}</p>` : ''}
+        ${pop(r)}
       </article>`;
   }
 
