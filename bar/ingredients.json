@@ -200,5 +200,7 @@
   "jamaican-rum": { "label": "Jamaican rum", "is": "aged-rum" },
   "old-tom-gin": { "label": "Old Tom gin", "is": "gin" },
   "punt-e-mes": { "label": "Punt e Mes", "is": "sweet-vermouth" },
-  "grand-marnier": { "label": "Grand Marnier", "is": "orange-liqueur" }
+  "grand-marnier": { "label": "Grand Marnier", "is": "orange-liqueur" },
+
+  "white-peach-liqueur": { "label": "White peach liqueur", "is": "peach-liqueur" }
 }

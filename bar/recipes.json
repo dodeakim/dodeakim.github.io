@@ -250,15 +250,6 @@
       "method": "Shake with ice and strain into a cocktail glass.",
       "garnish": "Lemon or lime slice",
       "note": "Less vodka and more cranberry than the usual 45–50 ml / 15–30 ml: deeper colour, lighter on alcohol." },
-    { "name": "Sex on the Beach", "ko": "섹스 온 더 비치", "video": "XhZ32xUTLv4", "views": 560000, "base": "Vodka", "glass": "Highball",
-      "items": [
-        { "need": "vodka", "amount": "60 ml" },
-        { "need": "peach-liqueur", "amount": "20 ml", "label": "Peachtree" },
-        { "need": "orange-juice", "amount": "60 ml" },
-        { "need": "cranberry-juice", "amount": "60 ml" }
-      ],
-      "method": "Build over ice in a hurricane glass.",
-      "garnish": "Orange slice, cherry" },
     { "name": "Espresso Martini", "ko": "에스프레소 마티니", "video": "qoOKpnJ9gv0", "views": 1640000, "base": "Vodka", "glass": "Martini",
       "items": [
         { "need": "vodka", "amount": "50 ml" },
@@ -1082,14 +1073,14 @@
       "garnish": "Lemon peel" },
     { "name": "White Peach Fuzzy Navel", "ko": "백도 퍼지네이블", "video": "Es8J8WF6gb0", "date": "2026-02-23", "views": 1160000, "base": "Liqueur", "glass": "Highball",
       "items": [
-        { "need": "peach-liqueur", "amount": "45 ml", "label": "White peach liqueur" },
+        { "need": "white-peach-liqueur", "amount": "45 ml", "label": "White peach liqueur" },
         { "need": "orange-juice", "amount": "145 ml" }
       ],
       "method": "Build over ice in a highball glass and stir well." },
     { "name": "White Peach Martini", "ko": "백도 마티니", "video": "Es8J8WF6gb0", "date": "2026-02-23", "views": 1160000, "base": "Vodka", "glass": "Martini",
       "items": [
         { "need": "vodka", "amount": "50 ml" },
-        { "need": "peach-liqueur", "amount": "10 ml", "label": "White peach liqueur" }
+        { "need": "white-peach-liqueur", "amount": "10 ml", "label": "White peach liqueur" }
       ],
       "method": "Stir with ice in a mixing glass and strain into a cocktail glass.",
       "garnish": "Wakamomo (pickled baby peach)" },

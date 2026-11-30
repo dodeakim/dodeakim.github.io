@@ -57,56 +57,86 @@
   .group-head .by { color: var(--muted); font-size: 13px; }
   .drinks { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
 
-  /* popular: rank number in the card corner */
-  .drink .rank {
-    position: absolute; top: 12px; right: 18px;
-    font-size: 40px; font-weight: 700; line-height: 1; letter-spacing: -0.03em;
-    color: var(--base, var(--muted)); opacity: .22; font-variant-numeric: tabular-nums;
-  }
-  .drink.ranked .eyebrow .aside { margin-right: 44px; }
   .empty { margin-top: 48px; color: var(--muted); }
   .credit { margin: 44px 0 0; font-size: 13px; color: var(--muted); }
 
   /* ---------- drink card ---------- */
   .drink {
-    position: relative;
-    display: flex; flex-direction: column; gap: 12px;
-    padding: 20px 22px 18px; border-radius: 16px;
-    background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow);
-    transition: transform .25s ease;
+    position: relative; display: flex; flex-direction: column;
+    border-radius: 16px; background: var(--card);
+    border: 1px solid var(--line); box-shadow: var(--shadow);
+    transition: transform .25s ease, box-shadow .25s ease;
   }
-  @media (hover: hover) { .drink:hover { transform: translateY(-2px); } }
-  .eyebrow {
-    display: flex; align-items: center; gap: 7px;
-    font-size: 11.5px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--muted);
+  @media (hover: hover) {
+    .drink:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,.08); }
   }
-  .eyebrow .aside { margin-left: auto; font-weight: 500; letter-spacing: 0; text-transform: none; font-size: 12.5px; }
-  .drink h4 { margin: -4px 0 0; font-size: 20px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.25; }
-  .drink h4 .ko { margin-left: 6px; font-size: 13px; font-weight: 400; letter-spacing: 0; color: var(--muted); }
-  .items {
-    list-style: none; margin: 0; padding: 12px 0 0; border-top: 1px solid var(--line);
-    display: grid; gap: 5px;
-  }
-  .items li { display: grid; grid-template-columns: 62px 1fr; gap: 10px; font-size: 14.5px; line-height: 1.45; }
-  .items .amt { color: var(--muted); font-variant-numeric: tabular-nums; }
-  .how { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--muted); }
   .drink:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 
-  /* hover (or tap) a card: which of my bottles fit each ingredient */
+  /* head: a wash of the spirit's colour, the glass, the name */
+  .drink-head {
+    display: flex; align-items: flex-start; gap: 12px;
+    padding: 16px 16px 14px; border-radius: 15px 15px 0 0;
+    background: color-mix(in srgb, var(--base, var(--muted)) 8%, var(--card));
+  }
+  .glass {
+    position: relative; flex: none; width: 40px; height: 40px; border-radius: 11px;
+    display: grid; place-items: center;
+    color: var(--base, var(--muted));
+    background: color-mix(in srgb, var(--base, var(--muted)) 17%, var(--card));
+  }
+  .glass svg {
+    width: 22px; height: 22px; fill: none; stroke: currentColor;
+    stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+  }
+  .drink .rank {
+    position: absolute; top: -7px; left: -7px; min-width: 20px; height: 20px; padding: 0 5px;
+    border-radius: 10px; display: grid; place-items: center;
+    background: var(--base, var(--muted)); color: #fff;
+    font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums;
+    box-shadow: 0 0 0 2px var(--card);
+  }
+  .title { flex: 1; min-width: 0; padding-top: 1px; }
+  .title h4 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.25; }
+  .title .ko { display: block; margin-top: 3px; font-size: 12.5px; color: var(--muted); }
+  .views {
+    flex: none; margin-top: 2px; padding: 3px 9px; border-radius: 980px;
+    font-size: 12px; font-variant-numeric: tabular-nums; color: var(--muted);
+    background: color-mix(in srgb, var(--fg) 6%, transparent);
+  }
+  .views:hover { color: var(--link); text-decoration: none; }
+
+  /* body: amounts in a tidy column, spirits stand out, method in two lines */
+  .drink-body { display: flex; flex-direction: column; gap: 12px; padding: 14px 16px 16px; }
+  /* one grid for the whole list: the amount column fits the longest amount (up to 110px) */
+  .items {
+    list-style: none; margin: 0; padding: 0;
+    display: grid; grid-template-columns: auto 1fr; gap: 5px 12px; font-size: 14.5px; line-height: 1.45;
+  }
+  .items li { display: contents; }
+  .items .amt { min-width: 44px; max-width: 110px; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .items .have .name { font-weight: 600; }
+  .how {
+    margin: 0; font-size: 13px; line-height: 1.5; color: var(--muted);
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+  }
+
+  /* hover (or tap) a card: the full method and which of my bottles fit */
   .drink:hover, .drink:focus-within { z-index: 3; }
   .pop {
     position: absolute; left: 10px; right: 10px; top: calc(100% - 8px); z-index: 4;
-    padding: 12px 14px; border-radius: 12px;
+    padding: 13px 15px; border-radius: 12px;
     background: var(--pop); border: 1px solid var(--line);
     box-shadow: 0 14px 36px rgba(0,0,0,.18);
     opacity: 0; visibility: hidden; transform: translateY(-4px); pointer-events: none;
     transition: opacity .15s ease, transform .15s ease, visibility .15s;
   }
   .drink:hover .pop, .drink:focus-within .pop { opacity: 1; visibility: visible; transform: none; }
-  .pop p {
-    margin: 0 0 8px; font-size: 11.5px; font-weight: 600; letter-spacing: .07em;
+  .pop-h {
+    margin: 0 0 6px; font-size: 11px; font-weight: 600; letter-spacing: .07em;
     text-transform: uppercase; color: var(--muted);
   }
+  .pop-h + dl, .pop-how + .pop-h { margin-top: 0; }
+  .pop-how { margin: 0 0 12px; font-size: 13.5px; line-height: 1.5; }
   .pop dl { margin: 0; display: grid; gap: 7px; }
   .pop dt { font-size: 12.5px; color: var(--muted); }
   .pop dd { margin: 1px 0 0; font-size: 13.5px; line-height: 1.4; }
@@ -233,32 +263,55 @@
     return { ...recipe, items, missing: items.filter(i => i.state === 'missing').length };
   }
 
+  // 잔 아이콘 (24x24 선 그림). 목록에 없는 잔은 Rocks 모양.
+  const GLASS = {
+    'Rocks':      '<path d="M5 8h14l-1.3 11.2a1.6 1.6 0 0 1-1.6 1.4H7.9a1.6 1.6 0 0 1-1.6-1.4Z"/><path d="M6 13h12"/>',
+    'Highball':   '<path d="M7 3h10l-1.2 17.2a1 1 0 0 1-1 .8H9.2a1 1 0 0 1-1-.8Z"/><path d="M7.6 10h8.8"/>',
+    'Coupe':      '<path d="M4 6h16c0 3.9-3.6 6.5-8 6.5S4 9.9 4 6Z"/><path d="M12 12.5V20M8.5 20.5h7"/>',
+    'Martini':    '<path d="M4 4h16l-8 9Z"/><path d="M12 13v7M8.5 20.5h7"/>',
+    'Mug':        '<path d="M5 6h10v12.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 5 18.5Z"/><path d="M15 9h2a2.5 2.5 0 0 1 0 5h-2"/>',
+    'Wine glass': '<path d="M7 3h10c0 5.4-2.2 8.5-5 8.5S7 8.4 7 3Z"/><path d="M12 11.5v8.5M8.5 20.5h7"/>',
+    'Flute':      '<path d="M9.2 2.5h5.6c0 6.5-1.2 9.5-2.8 9.5s-2.8-3-2.8-9.5Z"/><path d="M12 12v8M9 20.5h6"/>',
+    'Shot':       '<path d="M7.5 9h9l-1 11h-7Z"/><path d="M8 14h8"/>',
+    'Beer glass': '<path d="M6 5h9l-.8 15H6.8Z"/><path d="M15 8.5h1.8a2 2 0 0 1 2 2v3.5a2 2 0 0 1-2 2H14.4"/>',
+    'Tiki':       '<path d="M7 3h10l-1 17.5H8Z"/><path d="M9.8 8.5h1M13.2 8.5h1M10 13.5h4"/>',
+    'Bottle':     '<path d="M10 2.5h4V6l2 3v11.2a.8.8 0 0 1-.8.8H8.8a.8.8 0 0 1-.8-.8V9l2-3Z"/><path d="M8 13h8"/>',
+    'Pitcher':    '<path d="M6 4h10l-1 3 2.5 2v9a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3V7Z"/><path d="M17.5 10h1a2 2 0 0 1 0 4h-1"/>',
+  };
+  const glassIcon = g => `<svg viewBox="0 0 24 24" aria-hidden="true">${GLASS[g] || GLASS.Rocks}</svg>`;
+
   function item(i) {
-    return `<li><span class="amt">${esc(i.amount)}</span><span class="name">${esc(i.label)}</span></li>`;
+    return `<li class="${i.state}"><span class="amt">${esc(i.amount)}</span><span class="name">${esc(i.label)}</span></li>`;
   }
 
-  // 카드에 마우스를 올리면(모바일은 탭) 재료마다 쓸 수 있는 내 병 — 상위 type으로 호환되는 병까지 — 이 뜬다.
-  function pop(r) {
+  // 카드에 마우스를 올리면(모바일은 탭): 만드는 법 전체 + 재료마다 쓸 수 있는 내 병 (상위 type으로 호환되는 병까지).
+  function pop(r, how) {
     const rows = r.items.filter(i => i.bottles.length)
       .map(i => `<dt>${esc(i.label)}</dt><dd>${esc(i.bottles.map(b => b.name).join(', '))}</dd>`).join('');
-    return rows ? `<div class="pop"><p>From my shelf</p><dl>${rows}</dl></div>` : '';
+    return `<div class="pop"><p class="pop-h">${esc(r.glass)}</p>${how ? `<p class="pop-how">${esc(how)}</p>` : ''}` +
+           (rows ? `<p class="pop-h">From my shelf</p><dl>${rows}</dl>` : '') + '</div>';
   }
 
   const views = n => n >= 1e6 ? `${+(n / 1e6).toFixed(n < 1e7 ? 1 : 0)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}K` : `${n}`;
 
   function card(r, rank) {
-    const aside = r.video
-      ? `<a class="aside" href="https://www.youtube.com/shorts/${encodeURIComponent(r.video)}">` +
-        `${r.views ? `${views(r.views)} views` : 'Short'} &#8599;</a>` : '';
+    const link = r.video
+      ? `<a class="views" href="https://www.youtube.com/shorts/${encodeURIComponent(r.video)}" title="Watch the Short">` +
+        `${r.views ? views(r.views) : 'Short'} &#8599;</a>` : '';
     const how = [r.method, r.garnish && `Garnish: ${r.garnish}.`, r.note].filter(Boolean).join(' ');
     return `
-      <article class="drink${rank ? ' ranked' : ''}" data-base="${esc(r.base)}" tabindex="0">
-        ${rank ? `<span class="rank" aria-label="Rank ${rank}">${rank}</span>` : ''}
-        <div class="eyebrow"><span class="dot"></span>${esc(r.glass)}${aside}</div>
-        <h4>${esc(r.name)}${r.ko ? `<span class="ko" lang="ko">${esc(r.ko)}</span>` : ''}</h4>
-        <ul class="items">${r.items.map(item).join('')}</ul>
-        ${how ? `<p class="how">${esc(how)}</p>` : ''}
-        ${pop(r)}
+      <article class="drink" data-base="${esc(r.base)}" tabindex="0">
+        <div class="drink-head">
+          <span class="glass" role="img" aria-label="${esc(r.glass)}" title="${esc(r.glass)}">${glassIcon(r.glass)}` +
+            `${rank ? `<span class="rank" aria-label="Rank ${rank}">${rank}</span>` : ''}</span>
+          <div class="title"><h4>${esc(r.name)}</h4>${r.ko ? `<span class="ko" lang="ko">${esc(r.ko)}</span>` : ''}</div>
+          ${link}
+        </div>
+        <div class="drink-body">
+          <ul class="items">${r.items.map(item).join('')}</ul>
+          ${how ? `<p class="how">${esc(how)}</p>` : ''}
+        </div>
+        ${pop(r, how)}
       </article>`;
   }
 
