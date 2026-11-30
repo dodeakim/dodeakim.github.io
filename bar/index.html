@@ -22,35 +22,41 @@
   }
   .bar-top h2 { margin: 0; }
   .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-  .seg {
-    display: inline-flex; gap: 2px; padding: 3px; border-radius: 10px;
-    background: color-mix(in srgb, var(--fg) 7%, transparent);
-  }
-  .seg button {
-    font: inherit; font-size: 14px; color: var(--fg); opacity: .7;
-    border: 0; border-radius: 8px; background: transparent;
-    padding: 6px 13px; cursor: pointer;
-  }
-  .seg button[aria-pressed="true"] {
-    opacity: 1; font-weight: 600; background: var(--card);
-    box-shadow: 0 1px 4px rgba(0,0,0,.12);
-  }
-  .seg .count { margin-left: 5px; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
   .search {
     width: 210px; font: inherit; font-size: 14px; color: var(--fg);
     padding: 7px 13px; border-radius: 10px;
     border: 1px solid var(--line); background: var(--card);
   }
-  :where(.seg button, .search):focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
-  @media (max-width: 640px) { .search { width: 100%; } }
+  .search:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  @media (max-width: 640px) { .controls, .search { width: 100%; } }
 
-  /* ---------- groups ---------- */
-  .group-head { display: flex; align-items: baseline; gap: 10px; margin: 56px 0 18px; }
+  /* ---------- category chips ---------- */
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 7px;
+    font: inherit; font-size: 14px; color: var(--fg);
+    padding: 6px 13px; border-radius: 980px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--card);
+    transition: background .15s ease, border-color .15s ease, opacity .15s ease;
+  }
+  .chip .count { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .chip.zero { opacity: .45; }
+  .chip[aria-pressed="true"] {
+    color: var(--link); font-weight: 600;
+    border-color: color-mix(in srgb, var(--link) 35%, transparent);
+    background: color-mix(in srgb, var(--link) 10%, transparent);
+  }
+  .chip:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  .dot { flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--base, var(--muted)); }
+
+  /* ---------- category groups ---------- */
+  .group-head { display: flex; align-items: center; gap: 10px; margin: 52px 0 18px; }
+  .group-head .dot { width: 9px; height: 9px; }
   .group-head h3 { margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.015em; }
   .group-head .count { color: var(--muted); font-size: 17px; font-variant-numeric: tabular-nums; }
-  .group-head .from { margin-left: auto; font-size: 13px; }
   .drinks { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
   .empty { margin-top: 48px; color: var(--muted); }
+  .credit { margin: 44px 0 0; font-size: 13px; color: var(--muted); }
 
   /* ---------- drink card ---------- */
   .drink {
@@ -64,9 +70,7 @@
     display: flex; align-items: center; gap: 7px;
     font-size: 11.5px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--muted);
   }
-  .eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--base, var(--muted)); }
   .eyebrow .aside { margin-left: auto; font-weight: 500; letter-spacing: 0; text-transform: none; font-size: 12.5px; }
-  .eyebrow .need { color: var(--bad); }
   .drink h4 { margin: -4px 0 0; font-size: 20px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.25; }
   .drink h4 .ko { margin-left: 6px; font-size: 13px; font-weight: 400; letter-spacing: 0; color: var(--muted); }
   .items {
@@ -75,20 +79,19 @@
   }
   .items li { display: grid; grid-template-columns: 62px 1fr; gap: 10px; font-size: 14.5px; line-height: 1.45; }
   .items .amt { color: var(--muted); font-variant-numeric: tabular-nums; }
-  .items .missing .name { color: var(--bad); }
   .how { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--muted); }
 
-  /* base spirit dots */
-  .drink[data-base="Whisky"]  { --base: #c98a1c; }
-  .drink[data-base="Gin"]     { --base: #3e9e6c; }
-  .drink[data-base="Rum"]     { --base: #a4552a; }
-  .drink[data-base="Tequila"] { --base: #93b21c; }
-  .drink[data-base="Vodka"]   { --base: #4aa3df; }
-  .drink[data-base="Liqueur"] { --base: #a463d6; }
-  .drink[data-base="Wine"]    { --base: #bd3a55; }
-  .drink[data-base="Beer"]    { --base: #e0aa22; }
-  .drink[data-base="Soju"]    { --base: #2fb3a3; }
-  .drink[data-base="Shochu"]  { --base: #8b95a1; }
+  /* base spirit colours (card, chip and heading dots) */
+  [data-base="Whisky"]  { --base: #c98a1c; }
+  [data-base="Gin"]     { --base: #3e9e6c; }
+  [data-base="Rum"]     { --base: #a4552a; }
+  [data-base="Tequila"] { --base: #93b21c; }
+  [data-base="Vodka"]   { --base: #4aa3df; }
+  [data-base="Liqueur"] { --base: #a463d6; }
+  [data-base="Wine"]    { --base: #bd3a55; }
+  [data-base="Beer"]    { --base: #e0aa22; }
+  [data-base="Soju"]    { --base: #2fb3a3; }
+  [data-base="Shochu"]  { --base: #8b95a1; }
 
   /* ---------- shelf ---------- */
   .shelf { display: grid; gap: 34px 44px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
@@ -129,15 +132,12 @@
     <div class="bar-top">
       <h2>Home Bar</h2>
       <div class="controls">
-        <div class="seg" role="group" aria-label="Show drinks">
-          <button type="button" data-view="ready" aria-pressed="true">Ready<span class="count"></span></button>
-          <button type="button" data-view="almost" aria-pressed="false">Almost<span class="count"></span></button>
-          <button type="button" data-view="all" aria-pressed="false">All<span class="count"></span></button>
-        </div>
         <input class="search" id="search" type="search" placeholder="Search" aria-label="Search drinks, bottles, ingredients">
       </div>
     </div>
+    <div class="chips" id="chips" role="group" aria-label="Category"></div>
     <div id="drinks" aria-live="polite"></div>
+    <p class="credit">Shorts recipes: <a id="source" href="#">어쿠스틱 드링크 &#8599;</a></p>
   </div>
 </section>
 
@@ -196,56 +196,66 @@
 
   // 쓸 수 있는 병은 마우스를 올리면 보인다 (카드는 깔끔하게).
   function item(i) {
-    const tip = i.state === 'missing' ? 'Not on the shelf' : i.bottles.map(b => b.name).join(', ');
-    return `<li class="${i.state}"><span class="amt">${esc(i.amount)}</span>` +
+    const tip = i.bottles.map(b => b.name).join(', ');
+    return `<li><span class="amt">${esc(i.amount)}</span>` +
            `<span class="name"${tip ? ` title="${esc(tip)}"` : ''}>${esc(i.label)}</span></li>`;
   }
 
   function card(r) {
-    const need = r.missing ? `<span class="need">Need ${r.missing}</span>` : '';
-    const link = r.video ? `<a href="https://www.youtube.com/shorts/${encodeURIComponent(r.video)}">Short &#8599;</a>` : '';
-    const aside = need || link ? `<span class="aside">${[need, link].filter(Boolean).join(' · ')}</span>` : '';
+    const aside = r.video
+      ? `<a class="aside" href="https://www.youtube.com/shorts/${encodeURIComponent(r.video)}">Short &#8599;</a>` : '';
     const how = [r.method, r.garnish && `Garnish: ${r.garnish}.`, r.note].filter(Boolean).join(' ');
     return `
       <article class="drink" data-base="${esc(r.base)}">
-        <div class="eyebrow"><span class="dot"></span>${esc(r.base)} · ${esc(r.glass)}${aside}</div>
+        <div class="eyebrow"><span class="dot"></span>${esc(r.glass)}${aside}</div>
         <h4>${esc(r.name)}${r.ko ? `<span class="ko" lang="ko">${esc(r.ko)}</span>` : ''}</h4>
         <ul class="items">${r.items.map(item).join('')}</ul>
         ${how ? `<p class="how">${esc(how)}</p>` : ''}
       </article>`;
   }
 
-  const views = { ready: r => r.missing === 0, almost: r => r.missing === 1, all: () => true };
+  // 카테고리(base) 순서. 여기 없는 base는 뒤에 붙는다.
+  const BASES = ['Whisky', 'Gin', 'Rum', 'Tequila', 'Vodka', 'Liqueur', 'Wine', 'Beer', 'Soju', 'Shochu'];
 
   function start([shelfText, types, book]) {
     const bottles = parseShelf(shelfText);
-    const groups = [
-      { title: 'Classics', drinks: book.classics.map(r => evaluate(r, types, bottles)) },
-      { title: 'From the Shorts', from: book.source,
-        drinks: book.shorts.map(r => evaluate(r, types, bottles)).sort((a, b) => b.date.localeCompare(a.date)) },
-    ];
-    const all = groups.flatMap(g => g.drinks);
-    const buttons = Array.from(document.querySelectorAll('.seg button'));
+    // 선반에 있는 술로만 만들 수 있는 것만 보인다 (음료·시럽은 산다고 본다).
+    // 카테고리 안에서는 클래식(파일 순서)이 먼저, 그다음 Shorts(최신순).
+    const drinks = [...book.classics, ...[...book.shorts].sort((a, b) => b.date.localeCompare(a.date))]
+      .map(r => evaluate(r, types, bottles)).filter(r => r.missing === 0);
+    const bases = drinks.map(r => r.base);
+    const cats = [...BASES.filter(b => bases.includes(b)), ...new Set(bases.filter(b => !BASES.includes(b)))];
     const search = document.getElementById('search');
-    let view = 'ready';
+    const chips = document.getElementById('chips');
+    let cat = 'All';
 
-    buttons.forEach(b => {
-      b.querySelector('.count').textContent = all.filter(views[b.dataset.view]).length;
-      b.addEventListener('click', () => { view = b.dataset.view; draw(); });
+    document.getElementById('source').href = book.source.url;
+    chips.innerHTML = ['All', ...cats].map(c => c === 'All'
+      ? '<button type="button" class="chip" data-cat="All">All<span class="count"></span></button>'
+      : `<button type="button" class="chip" data-cat="${esc(c)}" data-base="${esc(c)}"><span class="dot"></span>${esc(c)}<span class="count"></span></button>`
+    ).join('');
+    chips.addEventListener('click', e => {
+      const chip = e.target.closest('.chip');
+      if (chip) { cat = chip.dataset.cat; draw(); }
     });
     search.addEventListener('input', draw);
 
     function draw() {
-      buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === view)));
       const q = search.value.trim().toLowerCase();
-      const match = r => !q || [r.name, r.ko, r.base, ...r.items.flatMap(i => [i.label, ...i.bottles.map(b => b.name)])]
-        .join(' ').toLowerCase().includes(q);
-      const html = groups.map(g => {
-        const shown = g.drinks.filter(views[view]).filter(match);
-        if (!shown.length) return '';
-        const from = g.from ? `<a class="from" href="${esc(g.from.url)}">${esc(g.from.name)} &#8599;</a>` : '';
-        return `<div class="group-head"><h3>${esc(g.title)}</h3><span class="count">${shown.length}</span>${from}</div>` +
-               `<div class="drinks">${shown.map(card).join('')}</div>`;
+      const shown = drinks.filter(r => !q ||
+        [r.name, r.ko, r.base, ...r.items.flatMap(i => [i.label, ...i.bottles.map(b => b.name)])]
+          .join(' ').toLowerCase().includes(q));
+      chips.querySelectorAll('.chip').forEach(c => {
+        const n = c.dataset.cat === 'All' ? shown.length : shown.filter(r => r.base === c.dataset.cat).length;
+        c.querySelector('.count').textContent = n;
+        c.classList.toggle('zero', n === 0);
+        c.setAttribute('aria-pressed', String(c.dataset.cat === cat));
+      });
+      const html = cats.filter(c => cat === 'All' || c === cat).map(c => {
+        const list = shown.filter(r => r.base === c);
+        if (!list.length) return '';
+        return `<div class="group-head" data-base="${esc(c)}"><span class="dot"></span><h3>${esc(c)}</h3>` +
+               `<span class="count">${list.length}</span></div><div class="drinks">${list.map(card).join('')}</div>`;
       }).join('');
       document.getElementById('drinks').innerHTML = html || '<p class="empty">No drinks match.</p>';
     }
