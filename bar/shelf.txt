@@ -1,0 +1,59 @@
+# My shelf. The Bar page reads this file and works out what I can make.
+#
+#   One bottle per line:    Name | type
+#   type  = an id from ingredients.json (bourbon, scotch, gin, campari, ...)
+#   [Group] lines only group the list on the page.
+#
+# New bottle: add a line.  Finished one: delete the line (or put # in front).
+
+[Whisky]
+The Balvenie French Oak | scotch
+The Balvenie DoubleWood | scotch
+Ki One Tiger | whisky
+Clynelish 14 | scotch
+Glen Grant 15 | scotch
+Wild Turkey Rare Breed | bourbon
+Russell's Reserve 10 | bourbon
+Johnnie Walker Green Label | scotch
+Buffalo Trace | bourbon
+Jack Daniel's | tennessee-whiskey
+Woven | scotch
+Bruichladdich The Classic Laddie | scotch
+Laphroaig 10 | scotch-peated
+Lagavulin 16 | scotch-peated
+Talisker 10 | scotch-peated
+GlenAllachie 15 | scotch
+Nomad Outland Whisky | whisky
+GlenDronach 12 | scotch
+Arran Sherry Cask Cask Strength | scotch
+Tamnavulin | scotch
+
+[Spirits]
+Vodka | vodka
+José Cuervo Gold | tequila
+Bacardí White | white-rum
+Bacardí 6 Year | aged-rum
+Ron Diaz 151 | overproof-rum
+Gordon's Gin | gin
+Tanqueray | gin
+
+[Liqueurs]
+Jack Daniel's Tennessee Apple | apple-liqueur
+Bols Cassis | creme-de-cassis
+Bols Melon | melon-liqueur
+De Kuyper Banana | banana-liqueur
+De Kuyper Blue Curaçao | blue-curacao
+Cointreau | triple-sec
+De Kuyper Peachtree | peach-liqueur
+Malibu | coconut-liqueur
+Kwai Feh | lychee-liqueur
+Campari | campari
+Sweet Vermouth | sweet-vermouth
+St-Germain | elderflower-liqueur
+Disaronno | amaretto
+Honey Liqueur | honey-liqueur
+Schnapps | schnapps
+
+[Syrups]
+Grenadine | grenadine
+Marie Brizard Cane Sugar Syrup | sugar-syrup

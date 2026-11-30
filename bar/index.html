@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Doyeon Kim — home bar: drinks I can make from my shelf.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<title>Home Bar — Doyeon Kim</title>
+<link rel="stylesheet" href="../site.css">
+<style>
+  :root { --ok: #248a3d; --warn: #b25000; --bad: #d70015; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ok: #30d158; --warn: #ff9f0a; --bad: #ff6961; }
+  }
+  .sidebar a.brand:hover { text-decoration: none; }
+  .bar-head h2 { margin-bottom: 16px; }
+  .stats { margin: 18px 0 0; color: var(--muted); font-size: 15px; font-variant-numeric: tabular-nums; }
+
+  /* ---------- controls ---------- */
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 44px 0 26px; }
+  .seg {
+    display: inline-flex; gap: 2px; padding: 3px; border-radius: 10px;
+    background: color-mix(in srgb, var(--fg) 7%, transparent);
+  }
+  .seg button {
+    font: inherit; font-size: 14px; color: var(--fg); opacity: .72;
+    border: 0; border-radius: 8px; background: transparent;
+    padding: 7px 13px; cursor: pointer;
+  }
+  .seg button[aria-pressed="true"] {
+    opacity: 1; font-weight: 600; background: var(--card);
+    box-shadow: 0 1px 4px rgba(0,0,0,.12);
+  }
+  .seg .count { margin-left: 5px; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+  .search {
+    flex: 1 1 220px; max-width: 320px;
+    font: inherit; font-size: 15px; color: var(--fg);
+    padding: 8px 14px; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--card);
+  }
+  :where(.seg button, .search):focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+
+  /* ---------- drink cards ---------- */
+  .drinks { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); }
+  .drink {
+    display: flex; flex-direction: column; gap: 12px;
+    padding: 22px 24px; border-radius: 18px;
+    background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow);
+  }
+  .drink-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .drink h3 { margin: 0; font-size: 21px; font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; }
+  .drink .ko { margin: 3px 0 0; font-size: 14px; color: var(--muted); }
+  .badge { flex: none; padding: 4px 10px; border-radius: 980px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .badge.ok   { color: var(--ok);   background: color-mix(in srgb, var(--ok) 13%, transparent); }
+  .badge.warn { color: var(--warn); background: color-mix(in srgb, var(--warn) 13%, transparent); }
+  .badge.off  { color: var(--muted); background: color-mix(in srgb, var(--fg) 7%, transparent); }
+  .glass { margin: 0; font-size: 14px; color: var(--muted); }
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  .items li { display: grid; grid-template-columns: 76px 1fr; gap: 10px; font-size: 15px; line-height: 1.35; }
+  .items .amt { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .items small { display: block; margin-top: 1px; font-size: 13px; color: var(--muted); }
+  .items .have small { color: var(--ok); }
+  .items .missing small { color: var(--bad); }
+  .method, .note { margin: 0; }
+  .method { font-size: 15px; }
+  .note { font-size: 13px; color: var(--muted); }
+  .watch { margin-top: auto; padding-top: 4px; font-size: 15px; }
+  .empty { color: var(--muted); }
+
+  /* ---------- shelf ---------- */
+  .shelf { display: grid; gap: 34px 44px; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+  .shelf h3 { margin: 0 0 10px; font-size: 17px; font-weight: 600; }
+  .shelf h3 span { margin-left: 6px; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+  .shelf ul { list-style: none; margin: 0; padding: 0; }
+  .shelf li {
+    display: flex; justify-content: space-between; gap: 14px;
+    padding: 8px 0; border-top: 1px solid var(--line); font-size: 15px;
+  }
+  .shelf li small { flex: none; font-size: 13px; color: var(--muted); text-align: right; }
+  .shelf li.unknown small { color: var(--bad); }
+  .credit { margin: 48px 0 0; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<aside class="sidebar">
+  <a class="brand" href="../">Doyeon Kim</a>
+  <nav>
+    <ul>
+      <li><a href="../#publications">Publications</a></li>
+      <li><a href="../#education">Education</a></li>
+      <li><a href="../#contact">Contact</a></li>
+      <li><a class="active" href="./" aria-current="page">Bar</a></li>
+    </ul>
+  </nav>
+  <div class="social">
+    <a href="https://github.com/dodeakim">GitHub</a>
+    <a href="https://scholar.google.com/citations?user=W9zGnr0AAAAJ">Scholar</a>
+    <a href="https://www.youtube.com/@dodeakim">YouTube</a>
+  </div>
+</aside>
+
+<div class="page">
+
+<section class="alt bar-head">
+  <div class="inner">
+    <h2>Home Bar</h2>
+    <p class="lead">Drinks I can mix from my own shelf, with recipes from the YouTube Shorts of
+      <a id="source" href="https://www.youtube.com/@%EC%96%B4%EC%BF%A0%EC%8A%A4%ED%8B%B1%EB%93%9C%EB%A7%81%ED%81%AC">어쿠스틱 드링크</a>.</p>
+    <p class="stats" id="stats"></p>
+
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Show drinks">
+        <button type="button" data-view="ready" aria-pressed="true">Ready<span class="count"></span></button>
+        <button type="button" data-view="almost" aria-pressed="false">One bottle away<span class="count"></span></button>
+        <button type="button" data-view="all" aria-pressed="false">All<span class="count"></span></button>
+      </div>
+      <input class="search" id="search" type="search" placeholder="Search drinks, bottles, ingredients"
+             aria-label="Search drinks, bottles, ingredients">
+    </div>
+    <div class="drinks" id="drinks" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="shelf-section">
+  <div class="inner">
+    <h2>Shelf</h2>
+    <div class="shelf" id="shelf"></div>
+    <p class="credit">Recipes are transcribed from the Short descriptions; watch the originals for the technique.
+      Mixers, juices and garnishes are assumed to be bought fresh.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="inner">
+    <span>Copyright &copy; <span id="y"></span> Doyeon Kim. All rights reserved.</span>
+  </div>
+</footer>
+</div>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+
+  // 데이터는 이 폴더의 파일 3개: shelf.txt (가진 술), ingredients.json (재료 종류), recipes.json (레시피).
+  // 술이 바뀌면 shelf.txt 한 줄만 고치면 되고, 만들 수 있는 칵테일은 여기서 다시 계산된다.
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+
+  function parseShelf(text) {
+    const bottles = [];
+    let group = 'Other';
+    for (const raw of text.split('\n')) {
+      const line = raw.trim();
+      if (!line || line.startsWith('#')) continue;
+      const header = line.match(/^\[(.+)\]$/);
+      if (header) { group = header[1]; continue; }
+      const [name, type] = line.split('|').map(s => s.trim());
+      if (name && type) bottles.push({ name, type, group });
+    }
+    return bottles;
+  }
+
+  // bourbon -> american-whiskey -> whisky
+  function lineage(types, t) {
+    const out = [];
+    while (t && !out.includes(t)) { out.push(t); t = types[t]?.is; }
+    return out;
+  }
+
+  function evaluate(recipe, types, bottles) {
+    const items = recipe.items.map(it => {
+      const needs = [].concat(it.need);
+      const label = it.label || needs.map(n => types[n]?.label || n).join(' or ');
+      if (needs.some(n => types[n]?.buy)) return { ...it, label, state: 'buy', bottles: [] };
+      const have = bottles.filter(b => needs.some(n => lineage(types, b.type).includes(n)));
+      return { ...it, label, state: have.length ? 'have' : 'missing', bottles: have };
+    });
+    return { ...recipe, items, missing: items.filter(i => i.state === 'missing').length };
+  }
+
+  function sourceText(item) {
+    if (item.state === 'buy') return '○ mixer';
+    if (item.state === 'missing') return '✕ not on shelf';
+    const names = item.bottles.map(b => b.name);
+    return '● ' + names.slice(0, 2).join(', ') + (names.length > 2 ? ` +${names.length - 2}` : '');
+  }
+
+  function badge(r) {
+    if (r.missing === 0) return '<span class="badge ok">Ready</span>';
+    return `<span class="badge ${r.missing === 1 ? 'warn' : 'off'}">Need ${r.missing} bottle${r.missing > 1 ? 's' : ''}</span>`;
+  }
+
+  function card(r) {
+    const items = r.items.map(i => `
+        <li class="${i.state}"><span class="amt">${esc(i.amount)}</span>
+          <span>${esc(i.label)}<small>${esc(sourceText(i))}</small></span></li>`).join('');
+    const method = [r.method, r.garnish && `Garnish: ${r.garnish}.`].filter(Boolean).join(' ');
+    return `
+      <article class="drink">
+        <div class="drink-head">
+          <div><h3>${esc(r.name)}</h3><p class="ko" lang="ko">${esc(r.ko)}</p></div>
+          ${badge(r)}
+        </div>
+        <p class="glass">${esc(r.glass)}</p>
+        <ul class="items">${items}</ul>
+        ${method ? `<p class="method">${esc(method)}</p>` : ''}
+        ${r.note ? `<p class="note">${esc(r.note)}</p>` : ''}
+        <a class="watch" href="https://www.youtube.com/shorts/${encodeURIComponent(r.video)}">Watch the Short &rsaquo;</a>
+      </article>`;
+  }
+
+  const views = { ready: r => r.missing === 0, almost: r => r.missing === 1, all: () => true };
+
+  function start([shelfText, types, book]) {
+    const bottles = parseShelf(shelfText);
+    const drinks = book.recipes.map(r => evaluate(r, types, bottles))
+      .sort((a, b) => a.missing - b.missing || b.date.localeCompare(a.date));
+    const buttons = Array.from(document.querySelectorAll('.seg button'));
+    const search = document.getElementById('search');
+    let view = 'ready';
+
+    buttons.forEach(b => {
+      b.querySelector('.count').textContent = drinks.filter(views[b.dataset.view]).length;
+      b.addEventListener('click', () => { view = b.dataset.view; draw(); });
+    });
+    search.addEventListener('input', draw);
+    document.getElementById('stats').textContent =
+      `${bottles.length} bottles · ${drinks.filter(views.ready).length} drinks ready · ${drinks.length} recipes`;
+
+    function draw() {
+      buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === view)));
+      const q = search.value.trim().toLowerCase();
+      const shown = drinks.filter(views[view]).filter(r => !q ||
+        [r.name, r.ko, r.glass, ...r.items.flatMap(i => [i.label, ...i.bottles.map(b => b.name)])]
+          .join(' ').toLowerCase().includes(q));
+      document.getElementById('drinks').innerHTML = shown.length
+        ? shown.map(card).join('')
+        : '<p class="empty">No drinks match. Try “All” or a different search.</p>';
+    }
+    draw();
+
+    // 선반: 그룹별 병 목록 + 몇 개 레시피에 쓰이는지. ingredients.json에 없는 type은 빨갛게 표시.
+    const groups = [...new Set(bottles.map(b => b.group))];
+    document.getElementById('shelf').innerHTML = groups.map(g => {
+      const list = bottles.filter(b => b.group === g);
+      return `<div><h3>${esc(g)}<span>${list.length}</span></h3><ul>${list.map(b => {
+        const known = b.type in types;
+        const used = drinks.filter(r => r.items.some(i => i.bottles.includes(b))).length;
+        const info = known ? `${types[b.type].label}${used ? ` · ${used} drink${used > 1 ? 's' : ''}` : ''}`
+                           : `unknown type “${b.type}”`;
+        return `<li class="${known ? '' : 'unknown'}"><span>${esc(b.name)}</span><small>${esc(info)}</small></li>`;
+      }).join('')}</ul></div>`;
+    }).join('');
+  }
+
+  Promise.all([
+    fetch('shelf.txt').then(r => r.text()),
+    fetch('ingredients.json').then(r => r.json()),
+    fetch('recipes.json').then(r => r.json()),
+  ]).then(start).catch(err => {
+    document.getElementById('drinks').innerHTML =
+      `<p class="empty">Could not load the bar data (${esc(err.message)}). ` +
+      'Opened from disk? Serve the site folder: <code>python3 -m http.server</code>.</p>';
+  });
+</script>
+
+</body>
+</html>

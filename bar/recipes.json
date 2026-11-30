@@ -1,0 +1,199 @@
+{
+  "_help": "Recipes from the channel's Shorts. need = ingredient type id(s) from ingredients.json (a list means any of them). checked = Shorts looked at that have no recipe in their description.",
+  "source": {
+    "name": "어쿠스틱 드링크",
+    "url": "https://www.youtube.com/@%EC%96%B4%EC%BF%A0%EC%8A%A4%ED%8B%B1%EB%93%9C%EB%A7%81%ED%81%AC",
+    "channelId": "UC1FZ59NCoUOpveg6nP6Dm-A"
+  },
+  "checked": ["uDTG8X_A2_s", "mR75nEv9xWc", "VFvtiz7xoXM", "vDn3NjeKWRc", "hGFDhY6b-Hg", "i678WWXVXBk"],
+  "recipes": [
+    {
+      "name": "Diesel", "ko": "디젤 (콜라비어)", "video": "D1IMcWhUP-I", "date": "2026-11-30",
+      "glass": "Frozen beer glass",
+      "items": [
+        { "need": "lager", "amount": "1 part" },
+        { "need": "cola", "amount": "1 part" }
+      ],
+      "method": "Tilt the glass and pour slowly.",
+      "note": "Non-alcoholic lager works too."
+    },
+    {
+      "name": "Korean Hot Toddy", "ko": "코리안 핫 토디", "video": "x0Mj0lxrhsA", "date": "2026-11-28",
+      "glass": "Heat-proof mug",
+      "items": [
+        { "need": "honey-liqueur", "amount": "45 ml" },
+        { "need": "lemon-juice", "amount": "10 ml" },
+        { "need": "hot-water", "amount": "90 ml" }
+      ],
+      "method": "Stir with a cinnamon stick.",
+      "garnish": "Lemon slice studded with 3 cloves, 1 star anise (optional)",
+      "note": "The Short uses Nagwa Honey."
+    },
+    {
+      "name": "Honey & Tonic", "ko": "나과 토닉", "video": "x0Mj0lxrhsA", "date": "2026-11-28",
+      "glass": "Glass with ice",
+      "items": [
+        { "need": "honey-liqueur", "amount": "1 part" },
+        { "need": "tonic-water", "amount": "3 parts" }
+      ],
+      "method": "Build over ice."
+    },
+    {
+      "name": "Hwayo Tonic", "ko": "화요토닉", "video": "8C3zGN5s3wA", "date": "2026-11-26",
+      "glass": "Rocks glass with ice",
+      "items": [
+        { "need": "soju", "amount": "1 part", "label": "Hwayo (premium soju)" },
+        { "need": "tonic-water", "amount": "2 parts" }
+      ],
+      "method": "Build over ice, squeeze in a lemon wedge."
+    },
+    {
+      "name": "Lemon Sour", "ko": "레몬사와", "video": "8C3zGN5s3wA", "date": "2026-11-26",
+      "glass": "Glass full of ice",
+      "items": [
+        { "need": "shochu", "amount": "1 part" },
+        { "need": "lemon-juice", "amount": "Plenty" },
+        { "need": "soda-water", "amount": "3 parts" }
+      ],
+      "method": "Build over ice.",
+      "garnish": "Lots of lemon wedges"
+    },
+    {
+      "name": "Paloma", "ko": "팔로마", "video": "8C3zGN5s3wA", "date": "2026-11-26",
+      "glass": "Highball glass with ice",
+      "items": [
+        { "need": "tequila", "amount": "45 ml" },
+        { "need": "lime-juice", "amount": "½ lime" },
+        { "need": "grapefruit-soda", "amount": "Top up" }
+      ],
+      "method": "Build over ice."
+    },
+    {
+      "name": "Fernet con Coca", "ko": "페르넷 콘 코카", "video": "8C3zGN5s3wA", "date": "2026-11-26",
+      "glass": "Highball glass with ice",
+      "items": [
+        { "need": "fernet", "amount": "1 part" },
+        { "need": "cola", "amount": "3 parts" }
+      ],
+      "method": "Build over ice, squeeze in lime."
+    },
+    {
+      "name": "Ranch Water", "ko": "랜치 워터", "video": "lQ6pQGAvHQY", "date": "2026-11-24",
+      "glass": "Highball glass",
+      "items": [
+        { "need": "tequila", "amount": "45 ml", "label": "Tequila (blanco preferred)" },
+        { "need": "lime-juice", "amount": "20 ml" },
+        { "need": "salt", "amount": "A pinch" },
+        { "need": "soda-water", "amount": "120 ml" }
+      ],
+      "method": "Tequila, lime and salt, fill with ice, top with soda, stir.",
+      "garnish": "Lime wedge",
+      "note": "Bottle version: take three sips from a 325 ml soda water, add the juice of ½ lime and 45–60 ml tequila."
+    },
+    {
+      "name": "Strawberry Yogurt Milkis", "ko": "딸기 요구르트 밀키스", "video": "EEGbGeysnUY", "date": "2026-11-18",
+      "glass": "Pitcher",
+      "items": [
+        { "need": "fruit-soju", "amount": "375 ml", "label": "Strawberry soju" },
+        { "need": "yogurt-drink", "amount": "160 ml" },
+        { "need": "milkis", "amount": "250 ml" }
+      ],
+      "method": "Mix in a pitcher."
+    },
+    {
+      "name": "Peach Tea Soju", "ko": "피치 티 소주", "video": "EEGbGeysnUY", "date": "2026-11-18",
+      "glass": "Rocks glass with ice",
+      "items": [
+        { "need": "fruit-soju", "amount": "2 parts", "label": "Peach soju" },
+        { "need": "peach-iced-tea", "amount": "1 part" }
+      ],
+      "method": "Stir.",
+      "garnish": "Lemon"
+    },
+    {
+      "name": "Honey Lemon Plum Soju", "ko": "허니 레몬 자두 소주", "video": "EEGbGeysnUY", "date": "2026-11-18",
+      "glass": "Glass with ice",
+      "items": [
+        { "need": "fruit-soju", "amount": "3 parts", "label": "Plum soju" },
+        { "need": "lemon-juice", "amount": "1 part" },
+        { "need": "honey-syrup", "amount": "1 part" }
+      ],
+      "method": "Stir.",
+      "garnish": "Lemon wedge"
+    },
+    {
+      "name": "Green Gradient", "ko": "그린 그라데이션", "video": "EEGbGeysnUY", "date": "2026-11-18",
+      "glass": "Highball glass with ice",
+      "items": [
+        { "need": "pineapple-juice", "amount": "120 ml" },
+        { "need": "fruit-soju", "amount": "45 ml", "label": "Green grape soju" },
+        { "need": "sports-drink", "amount": "60 ml" }
+      ],
+      "method": "Layer in this order."
+    },
+    {
+      "name": "Nagyfröccs", "ko": "나지프뢰치", "video": "ZDZ7fVwCAjg", "date": "2026-11-15",
+      "glass": "Wine glass with ice",
+      "items": [
+        { "need": "white-wine", "amount": "1–2 parts" },
+        { "need": "soda-water", "amount": "1 part" }
+      ],
+      "method": "Build over ice.",
+      "garnish": "Lemon slice"
+    },
+    {
+      "name": "White Sangria", "ko": "화이트 샹그리아", "video": "ZDZ7fVwCAjg", "date": "2026-11-15",
+      "glass": "Wine glass with ice",
+      "items": [
+        { "need": "white-wine", "amount": "120 ml" },
+        { "need": "triple-sec", "amount": "10 ml" },
+        { "need": "sugar-syrup", "amount": "10 ml" },
+        { "need": "soda-water", "amount": "40 ml" }
+      ],
+      "method": "Build over ice.",
+      "garnish": "Apple, orange and peach pieces"
+    },
+    {
+      "name": "Bicicletta", "ko": "비치클레타", "video": "ZDZ7fVwCAjg", "date": "2026-11-15",
+      "glass": "Highball glass with ice",
+      "items": [
+        { "need": "white-wine", "amount": "60 ml" },
+        { "need": "campari", "amount": "30 ml" },
+        { "need": "soda-water", "amount": "60 ml" }
+      ],
+      "method": "Build over ice."
+    },
+    {
+      "name": "Carajillo 43", "ko": "스팀팩 칵테일", "video": "-m0zSlrU3xQ", "date": "2026-11-09",
+      "glass": "Glass with ice",
+      "items": [
+        { "need": "licor-43", "amount": "45 ml" },
+        { "need": "espresso", "amount": "1 shot" }
+      ],
+      "method": "Build over ice.",
+      "garnish": "3 coffee beans"
+    },
+    {
+      "name": "Tinto de Verano", "ko": "가성비 와인 칵테일", "video": "eZYtgYGfI5o", "date": "2026-11-05",
+      "glass": "Glass with ice",
+      "items": [
+        { "need": "red-wine", "amount": "1 part" },
+        { "need": "lemon-lime-soda", "amount": "1 part" }
+      ],
+      "method": "Build over ice.",
+      "garnish": "Lemon and orange slices"
+    },
+    {
+      "name": "Matcha Cream", "ko": "말차 크림 디저트 칵테일", "video": "4mT_x3TgPQA", "date": "2026-11-01",
+      "glass": "Cocktail glass",
+      "items": [
+        { "need": "nocturne-jeju", "amount": "45 ml" },
+        { "need": "vanilla-vodka", "amount": "15 ml" },
+        { "need": "oat-milk", "amount": "45 ml" },
+        { "need": "matcha", "amount": "1.2 g" }
+      ],
+      "method": "Shake with ice, double strain. Float the cream on top.",
+      "note": "Cream: whipping cream 60 ml + Nocturne Jeju 20 ml, whipped in a mixing glass."
+    }
+  ]
+}
