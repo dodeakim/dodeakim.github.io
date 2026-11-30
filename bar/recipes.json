@@ -1899,7 +1899,7 @@
       ],
       "method": "Shake with ice and strain into a Collins glass filled with crushed ice.",
       "garnish": "Lemon slice, spearmint" },
-    { "name": "Ramos Gin Fizz", "ko": "라모스 진 피즈", "video": "8nGSye0UoVM", "date": "2025-05-30", "views": 3570000, "base": "Gin", "glass": "Highball",
+    { "name": "Ramos Gin Fizz", "ko": "라모스 진 피즈", "video": "8nGSye0UoVM", "date": "2025-05-30", "views": 3570000, "base": "Gin", "glass": "Highball", "hard": true,
       "items": [
         { "need": "gin", "amount": "45 ml" },
         { "need": "lemon-juice", "amount": "½ lemon" },
@@ -2309,7 +2309,7 @@
       ],
       "method": "Shake vodka, Cointreau, Peachtree and lime with ice. Pour blue curaçao into an iced hurricane glass, add the shaken mix, top with soda to 90% and float the whisky.",
       "garnish": "Lime wheel" },
-    { "name": "Flaming Midori Shot", "ko": "불 칵테일", "video": "Wh8qdexGSHc", "date": "2025-01-03", "views": 3650000, "base": "Liqueur", "glass": "Shot",
+    { "name": "Flaming Midori Shot", "ko": "불 칵테일", "video": "Wh8qdexGSHc", "date": "2025-01-03", "views": 3650000, "base": "Liqueur", "glass": "Shot", "hard": true,
       "items": [
         { "need": "melon-liqueur", "amount": "1 part", "label": "Midori" },
         { "need": "pineapple-juice", "amount": "1 part" },

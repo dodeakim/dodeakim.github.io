@@ -267,9 +267,12 @@
     // 카테고리 안에서는 클래식이 먼저, 그다음 Shorts. 둘 다 채널 조회수 순 (조회수 없으면 파일 순서).
     const byViews = list => list.map((r, i) => ({ r, i }))
       .sort((a, b) => (b.r.views || 0) - (a.r.views || 0) || a.i - b.i).map(x => x.r);
+    // 어려운 것도 뺀다: 기법이 어려운 것("hard") 또는 따로 구해야 하는 특수 재료("special")가 2개 이상.
+    const hard = r => r.hard || r.items.filter(i => [].concat(i.need).some(n => types[n]?.special)).length >= 2;
     const drinks = [...byViews(book.classics), ...byViews(book.shorts)]
-      .map(r => evaluate(r, types, bottles)).filter(r => r.missing === 0);
-    const popular = drinks.filter(r => r.views).sort((a, b) => b.views - a.views).slice(0, 8);
+      .map(r => evaluate(r, types, bottles)).filter(r => r.missing === 0 && !hard(r));
+    const popular = drinks.filter(r => r.views).sort((a, b) => b.views - a.views)
+      .filter((r, i, list) => list.findIndex(x => x.video === r.video) === i).slice(0, 8);   // one per Short
     const bases = drinks.map(r => r.base);
     const cats = [...BASES.filter(b => bases.includes(b)), ...new Set(bases.filter(b => !BASES.includes(b)))];
     const search = document.getElementById('search');
