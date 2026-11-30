@@ -30,7 +30,7 @@ Tamnavulin | scotch
 
 [Spirits]
 Smirnoff Red | vodka
-José Cuervo Gold | tequila
+José Cuervo Gold | tequila-gold
 Bacardí White | white-rum
 Bacardí 6 Year | aged-rum
 Ron Diaz 151 | overproof-rum

@@ -317,7 +317,7 @@
       "method": "Build over ice, squeeze in lime." },
     { "name": "Ranch Water", "ko": "랜치 워터", "video": "lQ6pQGAvHQY", "date": "2026-11-24", "views": 860000, "base": "Tequila", "glass": "Highball",
       "items": [
-        { "need": "tequila", "amount": "45 ml", "label": "Tequila (blanco)" },
+        { "need": "tequila-blanco", "amount": "45 ml", "label": "Tequila (blanco)" },
         { "need": "lime-juice", "amount": "20 ml" },
         { "need": "salt", "amount": "A pinch" },
         { "need": "soda-water", "amount": "120 ml" }
@@ -411,7 +411,7 @@
       "garnish": "Lemon" },
     { "name": "Buldak Batanga", "ko": "불닭 바탕가", "video": "3BXgm3yq924", "date": "2026-10-13", "views": 170000, "base": "Tequila", "glass": "Highball",
       "items": [
-        { "need": "tequila", "amount": "60 ml", "label": "Reposado tequila" },
+        { "need": "tequila-reposado", "amount": "60 ml", "label": "Reposado tequila" },
         { "need": "lime-juice", "amount": "15 ml" },
         { "need": "buldak-sauce", "amount": "3 ml" },
         { "need": "cola", "amount": "Top up" },
@@ -510,7 +510,7 @@
         { "need": "lager", "amount": "½ bottle", "label": "Corona, half drunk" },
         { "need": "gin", "amount": "15 ml" },
         { "need": "vodka", "amount": "15 ml" },
-        { "need": "tequila", "amount": "15 ml", "label": "Silver tequila" },
+        { "need": "tequila-blanco", "amount": "15 ml", "label": "Silver tequila" },
         { "need": "white-rum", "amount": "15 ml" },
         { "need": "blue-curacao", "amount": "15 ml" },
         { "need": "lime-juice", "amount": "½ lime" },
@@ -861,7 +861,7 @@
       "garnish": "Orange peel, 2 maraschino cherries" },
     { "name": "Almond Tequila Old Fashioned", "ko": "아몬드 데킬라 칵테일", "video": "sdgNWtwr0dQ", "date": "2026-05-22", "views": 280000, "base": "Tequila", "glass": "Rocks",
       "items": [
-        { "need": "tequila", "amount": "60 ml", "label": "Reposado tequila" },
+        { "need": "tequila-reposado", "amount": "60 ml", "label": "Reposado tequila" },
         { "need": "amaretto", "amount": "7.5 ml", "label": "Disaronno" },
         { "need": "agave-syrup", "amount": "5 ml" },
         { "need": "orange-bitters", "amount": "2 dashes" }
@@ -919,7 +919,7 @@
       "note": "A lighter option when a Negroni feels too strong." },
     { "name": "Blue Lavender Margarita", "ko": "위험해 보이는 칵테일", "video": "NCCEDUwYL0E", "date": "2026-05-01", "views": 4100000, "base": "Tequila", "glass": "Rocks",
       "items": [
-        { "need": "tequila", "amount": "40 ml", "label": "Añejo tequila" },
+        { "need": "tequila-anejo", "amount": "40 ml", "label": "Añejo tequila" },
         { "need": "mezcal", "amount": "15 ml" },
         { "need": "maraschino-liqueur", "amount": "10 ml" },
         { "need": "lime-juice", "amount": "20 ml" },
@@ -1054,7 +1054,7 @@
       "items": [
         { "need": "coffee-liqueur", "amount": "1 part", "label": "Kahlúa" },
         { "need": "irish-cream", "amount": "1 part", "label": "Baileys" },
-        { "need": "orange-liqueur", "amount": "1 part", "label": "Grand Marnier" }
+        { "need": "grand-marnier", "amount": "1 part", "label": "Grand Marnier" }
       ],
       "method": "Layer in a shot glass in this order." },
     { "name": "B-55", "ko": "B-55", "video": "Ffaed_q7TSg", "date": "2026-03-06", "views": 3260000, "base": "Liqueur", "glass": "Shot",
@@ -1124,7 +1124,7 @@
     { "name": "Orange Coffee", "ko": "오렌지 커피", "video": "qsKmHZ7wjPg", "date": "2026-02-13", "views": 440000, "base": "Liqueur", "glass": "Highball",
       "items": [
         { "need": "cognac", "amount": "15 ml" },
-        { "need": "orange-liqueur", "amount": "30 ml", "label": "Grand Marnier" },
+        { "need": "grand-marnier", "amount": "30 ml", "label": "Grand Marnier" },
         { "need": "orange-juice", "amount": "120 ml" },
         { "need": "espresso", "amount": "30 ml", "label": "Chilled espresso" }
       ],
@@ -1253,7 +1253,7 @@
       "note": "The channel finds it pairs even better with Irish whiskey." },
     { "name": "Rasta Layer", "ko": "레이어드 데킬라 칵테일", "video": "-Gs_Vzq7Wxc", "date": "2025-12-23", "views": 400000, "base": "Tequila", "glass": "Martini",
       "items": [
-        { "need": "tequila", "amount": "45 ml", "label": "Silver tequila" },
+        { "need": "tequila-blanco", "amount": "45 ml", "label": "Silver tequila" },
         { "need": "triple-sec", "amount": "15 ml" },
         { "need": "lemon-juice", "amount": "15 ml" },
         { "need": "blue-curacao", "amount": "15 ml" },
@@ -1275,7 +1275,7 @@
       "method": "Whip strawberry syrup and cream with an electric frother. Over a large ice cube in a rocks glass, stir rum, Kahlua and espresso for 5 s; add coconut water (and salt if it isn't salty), stir lightly and float the strawberry cream." },
     { "name": "Zombie", "ko": "좀비", "video": "OoFhiLO5C1o", "date": "2025-12-10", "views": 6550000, "base": "Rum", "glass": "Tiki",
       "items": [
-        { "need": "aged-rum", "amount": "30 ml", "label": "Jamaican rum" },
+        { "need": "jamaican-rum", "amount": "30 ml", "label": "Jamaican rum" },
         { "need": "aged-rum", "amount": "30 ml", "label": "Bacardí Gold" },
         { "need": "overproof-rum", "amount": "15 ml", "label": "Ron Diaz 151" },
         { "need": "lime-juice", "amount": "22.5 ml" },
@@ -1289,7 +1289,7 @@
       "garnish": "Tiki-style garnish" },
     { "name": "Tequila New York Sour", "ko": "데킬라 와인 사워", "video": "IVW3ogKXUv4", "date": "2025-12-03", "views": 1670000, "base": "Tequila", "glass": "Coupe",
       "items": [
-        { "need": "tequila", "amount": "45 ml", "label": "Tequila (silver)" },
+        { "need": "tequila-blanco", "amount": "45 ml", "label": "Tequila (silver)" },
         { "need": "lime-juice", "amount": "30 ml" },
         { "need": "sugar-syrup", "amount": "10 ml", "label": "Rich sugar syrup" },
         { "need": "red-wine", "amount": "15 ml" }
@@ -1308,7 +1308,7 @@
       "note": "Use Cherry Heering: De Kuyper cherry liqueur tastes like cherry candy and changes the drink." },
     { "name": "Pearl Diver", "ko": "펄 다이버", "video": "KbWKp2RKN00", "date": "2025-11-24", "views": 1470000, "base": "Rum", "glass": "Tiki",
       "items": [
-        { "need": "aged-rum", "amount": "15 ml", "label": "Appleton (Jamaican)" },
+        { "need": "jamaican-rum", "amount": "15 ml", "label": "Appleton (Jamaican)" },
         { "need": "dark-rum", "amount": "22.5 ml", "label": "Demerara rum (or dark rum)" },
         { "need": "aged-rum", "amount": "45 ml", "label": "Bacardí 8" },
         { "need": "orange-juice", "amount": "30 ml", "label": "Fresh orange juice" },
@@ -1638,14 +1638,14 @@
       "method": "Stir with ice and strain into a rocks glass over ice.",
       "garnish": "Lemon peel",
       "note": "A blended Scotch with some smoke works best (Johnnie Walker Black or Double Black, J&B 15, Black Bottle)." },
-    { "name": "Strongest Cocktail", "ko": "가장 독한 칵테일", "video": "YBxsq47ebms", "date": "2025-07-14", "views": 3550000, "base": "Rum", "glass": "Rocks",
+    { "name": "Faust", "ko": "파우스트", "video": "YBxsq47ebms", "date": "2025-07-14", "views": 3550000, "base": "Rum", "glass": "Rocks",
       "items": [
         { "need": "overproof-rum", "amount": "30 ml" },
         { "need": "white-rum", "amount": "30 ml", "label": "Bacardí White" },
         { "need": "creme-de-cassis", "amount": "15 ml" }
       ],
       "method": "Build over ice in a rocks glass and stir." },
-    { "name": "Strongest Cocktail (Mild)", "ko": "가장 독한 칵테일 순한맛", "video": "YBxsq47ebms", "date": "2025-07-14", "views": 3550000, "base": "Rum", "glass": "Rocks",
+    { "name": "Faust (Mild)", "ko": "파우스트 순한맛", "video": "YBxsq47ebms", "date": "2025-07-14", "views": 3550000, "base": "Rum", "glass": "Rocks",
       "items": [
         { "need": "overproof-rum", "amount": "20 ml", "label": "Ron Diaz 151" },
         { "need": "white-rum", "amount": "10 ml", "label": "Bacardí White" },
@@ -1687,7 +1687,7 @@
       "items": [
         { "need": "vodka", "amount": "40 ml" },
         { "need": "peach-liqueur", "amount": "10 ml" },
-        { "need": "orange-liqueur", "amount": "10 ml", "label": "Grand Marnier" },
+        { "need": "grand-marnier", "amount": "10 ml", "label": "Grand Marnier" },
         { "need": "blue-curacao", "amount": "1 tsp" },
         { "need": "lemon-juice", "amount": "1 tsp" }
       ],
@@ -1799,7 +1799,7 @@
     { "name": "Oaxaca Old Fashioned", "ko": "메즈칼 올드패션드", "video": "ySHbWqEfuB0", "date": "2025-05-23", "views": 400000, "base": "Tequila", "glass": "Rocks",
       "items": [
         { "need": "mezcal", "amount": "30 ml" },
-        { "need": "tequila", "amount": "30 ml", "label": "Reposado tequila" },
+        { "need": "tequila-reposado", "amount": "30 ml", "label": "Reposado tequila" },
         { "need": "agave-syrup", "amount": "1 tsp" },
         { "need": "chocolate-bitters", "amount": "2 dashes" }
       ],
@@ -1837,7 +1837,7 @@
         { "need": "mezcal", "amount": "22.5 ml" },
         { "need": "cognac", "amount": "22.5 ml" },
         { "need": "maraschino-liqueur", "amount": "15 ml", "label": "Luxardo Maraschino" },
-        { "need": "sweet-vermouth", "amount": "30 ml", "label": "Punt e Mes" },
+        { "need": "punt-e-mes", "amount": "30 ml", "label": "Punt e Mes" },
         { "need": "peychauds-bitters", "amount": "2 dashes" }
       ],
       "method": "Stir with ice and strain into a coupe.",
@@ -2038,7 +2038,7 @@
     { "name": "Spicy Margarita", "ko": "매운 마가리타", "video": "VHK5P5JK45Q", "date": "2025-02-15", "views": 380000, "base": "Tequila", "glass": "Rocks",
       "items": [
         { "need": "chili-pepper", "amount": "5–7 slices", "label": "Cheongyang chili" },
-        { "need": "tequila", "amount": "60 ml", "label": "Silver tequila" },
+        { "need": "tequila-blanco", "amount": "60 ml", "label": "Silver tequila" },
         { "need": "triple-sec", "amount": "15 ml" },
         { "need": "lime-juice", "amount": "1 lime" },
         { "need": "agave-syrup", "amount": "15 ml" }
@@ -2075,7 +2075,7 @@
       "garnish": "Orange peel" },
     { "name": "Hurricane", "ko": "허리케인", "video": "lhMMOUVx8LA", "date": "2025-02-04", "views": 990000, "base": "Rum", "glass": "Highball",
       "items": [
-        { "need": "dark-rum", "amount": "60 ml", "label": "Jamaican rum" },
+        { "need": "jamaican-rum", "amount": "60 ml", "label": "Jamaican rum" },
         { "need": "white-rum", "amount": "60 ml" },
         { "need": "orange-juice", "amount": "30 ml" },
         { "need": "lime-juice", "amount": "1 lime" },
@@ -2129,7 +2129,7 @@
       "garnish": "Lemon peel (optional)" },
     { "name": "Old Tom Maraschino Sour", "ko": "유명인의 칵테일", "video": "Y2TsP1heHhE", "date": "2025-01-22", "views": 290000, "base": "Gin", "glass": "Coupe",
       "items": [
-        { "need": "gin", "amount": "45 ml", "label": "Old Tom gin (Hayman's)" },
+        { "need": "old-tom-gin", "amount": "45 ml", "label": "Old Tom gin (Hayman's)" },
         { "need": "sweet-vermouth", "amount": "30 ml" },
         { "need": "lime-juice", "amount": "15 ml" },
         { "need": "maraschino-liqueur", "amount": "10 ml", "label": "Luxardo Maraschino" }
@@ -2226,7 +2226,7 @@
       "garnish": "Lemon slice, mint" },
     { "name": "Elf on the Shelf", "ko": "엘프 온 더 쉘프", "video": "sg9_33nuyRQ", "date": "2024-12-20", "views": 270000, "base": "Tequila", "glass": "Coupe",
       "items": [
-        { "need": "tequila", "amount": "40 ml", "label": "Tequila (silver)" },
+        { "need": "tequila-blanco", "amount": "40 ml", "label": "Tequila (silver)" },
         { "need": "fino-sherry", "amount": "15 ml" },
         { "need": "elderflower-liqueur", "amount": "15 ml" },
         { "need": "triple-sec", "amount": "7.5 ml" },
@@ -2236,7 +2236,7 @@
       "garnish": "Apple mint, Santa elf figure" },
     { "name": "Siesta", "ko": "시에스타", "video": "IjIcGOKLVck", "date": "2024-12-18", "views": 410000, "base": "Tequila", "glass": "Coupe",
       "items": [
-        { "need": "tequila", "amount": "45 ml", "label": "Silver tequila" },
+        { "need": "tequila-blanco", "amount": "45 ml", "label": "Silver tequila" },
         { "need": "grapefruit-juice", "amount": "15 ml" },
         { "need": "lime-juice", "amount": "½ lime" },
         { "need": "sugar-syrup", "amount": "15 ml" },
@@ -2322,7 +2322,7 @@
       "note": "Also served as a shot instead of on the rocks." },
     { "name": "Tequila Pineapple", "ko": "멕시코 칵테일", "video": "j1K2VZydbYc", "date": "2024-11-01", "views": 380000, "base": "Tequila", "glass": "Coupe",
       "items": [
-        { "need": "tequila", "amount": "45 ml", "label": "Reposado tequila" },
+        { "need": "tequila-reposado", "amount": "45 ml", "label": "Reposado tequila" },
         { "need": "pineapple-juice", "amount": "90 ml" },
         { "need": "lime-juice", "amount": "½ lime (15 ml)" }
       ],
@@ -2368,7 +2368,7 @@
       "method": "Put the ice pop in a highball glass, then add the soju and cider." },
     { "name": "Batanga", "ko": "바탕가", "video": "DQ5sco_98Vw", "date": "2024-03-26", "views": 4230000, "base": "Tequila", "glass": "Highball",
       "items": [
-        { "need": "tequila", "amount": "45 ml", "label": "Silver tequila" },
+        { "need": "tequila-blanco", "amount": "45 ml", "label": "Silver tequila" },
         { "need": "lime-juice", "amount": "½ lime" },
         { "need": "cola", "amount": "Top up" }
       ],

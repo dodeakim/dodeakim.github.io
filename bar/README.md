@@ -17,7 +17,9 @@
 - `base` (Whisky, Gin, Rum, Tequila, Vodka, Brandy, Liqueur, Wine, Beer, Soju, Shochu, Makgeolli, Sake) is the category the
   drink is listed under and the colour of its dot. Within a category, classics come first, then Shorts; both by `views`.
 - Hard drinks are hidden too: a recipe with `"hard": true` (technique: flaming, minutes of shaking) or one that needs
-  two or more `"special": true` ingredients (specialty syrups and bitters you would have to hunt down or make).
+  any `"special": true` ingredient (hard to get in Korea and not quick to make at home: orgeat, falernum, Peychaud's...).
+- A label naming a style or product the generic type does not guarantee gets its own sub-type
+  (`tequila-blanco`, `jamaican-rum`, `old-tom-gin`, ...), so a different bottle never stands in.
 - `views` is the Short's view count on the channel; the top 8 makeable drinks by views form the Popular row.
 - Left out on purpose: names with profanity, and recipes that need a specific product not on the shelf
   (no stand-ins). Brand names of a generic category map to the category (Grey Goose -> vodka).
