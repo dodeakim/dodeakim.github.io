@@ -211,7 +211,7 @@
         { "need": "sugar-syrup", "amount": "12 ml", "label": "Rich sugar syrup" }
       ],
       "method": "Shake with ice and strain into a coupe." },
-    { "name": "Mojito", "ko": "딸기 모히토", "video": "jh4z18HaTug", "views": 3910000, "base": "Rum", "glass": "Highball",
+    { "name": "Strawberry Mojito", "ko": "딸기 모히토", "video": "jh4z18HaTug", "views": 3910000, "base": "Rum", "glass": "Highball",
       "items": [
         { "need": "lime-juice", "amount": "½ lime, in quarters" },
         { "need": "strawberry", "amount": "5" },

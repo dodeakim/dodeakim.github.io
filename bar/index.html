@@ -33,7 +33,7 @@
   /* ---------- category chips ---------- */
   .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
   .chip {
-    display: inline-flex; align-items: center; gap: 7px;
+    flex: none; display: inline-flex; align-items: center; gap: 7px;
     font: inherit; font-size: 14px; color: var(--fg);
     padding: 6px 13px; border-radius: 980px; cursor: pointer;
     border: 1px solid var(--line); background: var(--card);
@@ -48,6 +48,49 @@
   }
   .chip:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
   .dot { flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--base, var(--muted)); }
+  /* phone: one row that scrolls sideways, edge to edge */
+  @media (max-width: 640px) {
+    .chips {
+      flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;
+      margin: 22px -22px 0; padding: 0 22px;
+    }
+    .chips::-webkit-scrollbar { display: none; }
+  }
+
+  /* ---------- popular: ranked tiles; a tile jumps to the full card below ---------- */
+  .tops { display: grid; gap: 12px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .top {
+    display: flex; flex-direction: column; gap: 2px; min-width: 0;
+    padding: 14px 16px 15px; border-radius: 14px; color: var(--fg);
+    border: 1px solid color-mix(in srgb, var(--base, var(--muted)) 22%, var(--line));
+    background: color-mix(in srgb, var(--base, var(--muted)) 9%, var(--card));
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .top:hover { text-decoration: none; }
+  @media (hover: hover) {
+    .top:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,.08); }
+  }
+  .top:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  .top-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+  .top-rank {
+    font-size: 30px; font-weight: 700; line-height: 1; letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums; color: var(--base, var(--muted));
+  }
+  .top .glass { width: 34px; height: 34px; border-radius: 10px; }
+  .top .glass svg { width: 19px; height: 19px; }
+  .top b { font-size: 16px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.25; }
+  .top .ko { font-size: 12.5px; color: var(--muted); }
+  .top-views { margin-top: auto; padding-top: 8px; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  @media (max-width: 900px) { .tops { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) {
+    .tops {
+      grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 158px;
+      overflow-x: auto; scrollbar-width: none; scroll-snap-type: x mandatory;
+      margin: 0 -22px; padding: 2px 22px 8px; scroll-padding: 0 22px;
+    }
+    .tops::-webkit-scrollbar { display: none; }
+    .top { scroll-snap-align: start; }
+  }
 
   /* ---------- category groups ---------- */
   .group-head { display: flex; align-items: center; gap: 10px; margin: 52px 0 18px; }
@@ -71,6 +114,12 @@
     .drink:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,.08); }
   }
   .drink:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  .drink { scroll-margin: 80px 0; }
+  .drink.flash { animation: flash 1.6s ease; }
+  @keyframes flash {
+    0%, 35% { box-shadow: 0 0 0 3px color-mix(in srgb, var(--base, var(--link)) 70%, transparent); }
+    100%    { box-shadow: 0 0 0 3px transparent; }
+  }
 
   /* head: a wash of the spirit's colour, the glass, the name */
   .drink-head {
@@ -88,13 +137,6 @@
     width: 22px; height: 22px; fill: none; stroke: currentColor;
     stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
   }
-  .drink .rank {
-    position: absolute; top: -7px; left: -7px; min-width: 20px; height: 20px; padding: 0 5px;
-    border-radius: 10px; display: grid; place-items: center;
-    background: var(--base, var(--muted)); color: #fff;
-    font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums;
-    box-shadow: 0 0 0 2px var(--card);
-  }
   .title { flex: 1; min-width: 0; padding-top: 1px; }
   .title h4 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.25; }
   .title .ko { display: block; margin-top: 3px; font-size: 12.5px; color: var(--muted); }
@@ -105,18 +147,24 @@
   }
   .views:hover { color: var(--link); text-decoration: none; }
 
-  /* body: amounts in a tidy column, spirits stand out, method in two lines */
-  .drink-body { display: flex; flex-direction: column; gap: 12px; padding: 14px 16px 16px; }
-  /* one grid for the whole list: the amount column fits the longest amount (up to 110px) */
+  /* body: a bar-menu list (name ··· amount), spirits stand out; the method sits at the foot,
+     so the cards in a row end on one line */
+  .drink-body { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 14px 16px 16px; }
   .items {
     list-style: none; margin: 0; padding: 0;
-    display: grid; grid-template-columns: auto 1fr; gap: 5px 12px; font-size: 14.5px; line-height: 1.45;
+    display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; line-height: 1.4;
   }
-  .items li { display: contents; }
-  .items .amt { min-width: 44px; max-width: 110px; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .items li { display: flex; align-items: baseline; gap: 8px; }
+  .items .name { min-width: 0; }
+  .items .lead {
+    flex: 1; min-width: 14px; transform: translateY(-.28em);
+    border-bottom: 1px dotted color-mix(in srgb, var(--fg) 24%, transparent);
+  }
+  .items .amt { flex: none; max-width: 46%; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
   .items .have .name { font-weight: 600; }
   .how {
-    margin: 0; font-size: 13px; line-height: 1.5; color: var(--muted);
+    margin: auto 0 0; padding-top: 12px; border-top: 1px solid var(--line);
+    font-size: 13px; line-height: 1.5; color: var(--muted);
     display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
   }
 
@@ -140,7 +188,7 @@
   .pop dl { margin: 0; display: grid; gap: 7px; }
   .pop dt { font-size: 12.5px; color: var(--muted); }
   .pop dd { margin: 1px 0 0; font-size: 13.5px; line-height: 1.4; }
-  @media (prefers-reduced-motion: reduce) { .pop, .drink { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .pop, .drink, .top { transition: none; } .drink.flash { animation: none; } }
 
   /* base spirit colours (card, chip and heading dots) */
   [data-base="Whisky"]  { --base: #c98a1c; }
@@ -281,7 +329,8 @@
   const glassIcon = g => `<svg viewBox="0 0 24 24" aria-hidden="true">${GLASS[g] || GLASS.Rocks}</svg>`;
 
   function item(i) {
-    return `<li class="${i.state}"><span class="amt">${esc(i.amount)}</span><span class="name">${esc(i.label)}</span></li>`;
+    return `<li class="${i.state}"><span class="name">${esc(i.label)}</span><span class="lead"></span>` +
+           `<span class="amt">${esc(i.amount)}</span></li>`;
   }
 
   // 카드에 마우스를 올리면(모바일은 탭): 만드는 법 전체 + 재료마다 쓸 수 있는 내 병 (상위 type으로 호환되는 병까지).
@@ -294,16 +343,15 @@
 
   const views = n => n >= 1e6 ? `${+(n / 1e6).toFixed(n < 1e7 ? 1 : 0)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}K` : `${n}`;
 
-  function card(r, rank) {
+  function card(r, id) {
     const link = r.video
       ? `<a class="views" href="https://www.youtube.com/shorts/${encodeURIComponent(r.video)}" title="Watch the Short">` +
         `${r.views ? views(r.views) : 'Short'} &#8599;</a>` : '';
     const how = [r.method, r.garnish && `Garnish: ${r.garnish}.`, r.note].filter(Boolean).join(' ');
     return `
-      <article class="drink" data-base="${esc(r.base)}" tabindex="0">
+      <article class="drink" id="${id}" data-base="${esc(r.base)}" tabindex="0">
         <div class="drink-head">
-          <span class="glass" role="img" aria-label="${esc(r.glass)}" title="${esc(r.glass)}">${glassIcon(r.glass)}` +
-            `${rank ? `<span class="rank" aria-label="Rank ${rank}">${rank}</span>` : ''}</span>
+          <span class="glass" role="img" aria-label="${esc(r.glass)}" title="${esc(r.glass)}">${glassIcon(r.glass)}</span>
           <div class="title"><h4>${esc(r.name)}</h4>${r.ko ? `<span class="ko" lang="ko">${esc(r.ko)}</span>` : ''}</div>
           ${link}
         </div>
@@ -313,6 +361,17 @@
         </div>
         ${pop(r, how)}
       </article>`;
+  }
+
+  // Popular: 순위 타일. 누르면 아래 카테고리의 전체 카드로 이동.
+  function tile(r, rank, id) {
+    return `
+      <a class="top" href="#${id}" data-base="${esc(r.base)}">
+        <span class="top-row"><span class="top-rank">${rank}</span>` +
+          `<span class="glass" role="img" aria-label="${esc(r.glass)}">${glassIcon(r.glass)}</span></span>
+        <b>${esc(r.name)}</b>${r.ko ? `<span class="ko" lang="ko">${esc(r.ko)}</span>` : ''}
+        <span class="top-views">${views(r.views)} views</span>
+      </a>`;
   }
 
   // 카테고리(base) 순서. 여기 없는 base는 뒤에 붙는다.
@@ -347,6 +406,15 @@
       if (chip) { cat = chip.dataset.cat; draw(); }
     });
     search.addEventListener('input', draw);
+    const id = r => `d${drinks.indexOf(r)}`;
+    document.getElementById('drinks').addEventListener('click', e => {
+      const t = e.target.closest('.top');
+      const target = t && document.getElementById(t.hash.slice(1));
+      if (!target) return;
+      e.preventDefault();
+      target.scrollIntoView({ block: 'center' });
+      target.classList.remove('flash'); void target.offsetWidth; target.classList.add('flash');
+    });
 
     function draw() {
       const q = search.value.trim().toLowerCase();
@@ -361,12 +429,12 @@
       });
       const top = cat === 'All' && !q && popular.length
         ? `<div class="group-head"><h3>Popular</h3><span class="by">by Shorts views</span></div>` +
-          `<div class="drinks">${popular.map((r, i) => card(r, i + 1)).join('')}</div>` : '';
+          `<div class="tops">${popular.map((r, i) => tile(r, i + 1, id(r))).join('')}</div>` : '';
       const html = top + cats.filter(c => cat === 'All' || c === cat).map(c => {
         const list = shown.filter(r => r.base === c);
         if (!list.length) return '';
         return `<div class="group-head" data-base="${esc(c)}"><span class="dot"></span><h3>${esc(c)}</h3>` +
-               `<span class="count">${list.length}</span></div><div class="drinks">${list.map(r => card(r)).join('')}</div>`;
+               `<span class="count">${list.length}</span></div><div class="drinks">${list.map(r => card(r, id(r))).join('')}</div>`;
       }).join('');
       document.getElementById('drinks').innerHTML = html || '<p class="empty">No drinks match.</p>';
     }
