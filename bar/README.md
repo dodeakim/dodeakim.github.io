@@ -18,11 +18,13 @@
   drink is listed under and the colour of its dot. Within a category, classics come first, then Shorts; both by `views`.
 - Hard drinks are hidden too: a recipe with `"hard": true` (technique: flaming, minutes of shaking) or one that needs
   any `"special": true` ingredient (hard to get in Korea and not quick to make at home: orgeat, falernum, Peychaud's...).
-- A label naming a style or product the generic type does not guarantee gets its own sub-type
-  (`tequila-blanco`, `jamaican-rum`, `old-tom-gin`, ...), so a different bottle never stands in.
+- A label naming a style or a product the generic type does not guarantee gets its own sub-type
+  (`tequila-blanco`, `jamaican-rum`, `havana-club-3`, `midori`, `hwayo-41`, ...), so a different bottle never
+  stands in. Products on the shelf keep the generic type (`Peachtree` -> `peach-liqueur`).
+  Bought a bottle a recipe names? Give its shelf line that sub-type: `Midori | midori`.
 - `views` is the Short's view count on the channel; the top 8 makeable drinks by views form the Popular row.
 - Left out on purpose: names with profanity, and recipes that need a specific product not on the shelf
-  (no stand-ins). Brand names of a generic category map to the category (Grey Goose -> vodka).
+  (no stand-ins). A label that only gives an example (`Whisky (e.g. Kakubin)`) or a choice (`Vodka or gin`) stays generic.
 
 New Shorts: `python3 bar/tools/new_shorts.py` prints the Shorts in the channel feed (latest 15) that are not in
 `recipes.json` yet, with their description. Add the recipes to `shorts`, and put the ids of Shorts without a recipe

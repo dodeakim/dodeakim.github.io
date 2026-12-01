@@ -128,8 +128,8 @@
       "note": "Carton liquid egg white is the easiest way to add egg." },
     { "name": "Penicillin", "ko": "페니실린", "video": "BedIvGLvqEw", "views": 600000, "base": "Whisky", "glass": "Rocks",
       "items": [
-        { "need": "scotch", "amount": "40 ml", "label": "Blended Scotch (Johnnie Walker Double Black)" },
-        { "need": "scotch-peated", "amount": "10 ml + 10 ml float", "label": "Hart Brothers" },
+        { "need": "johnnie-walker-double-black", "amount": "40 ml", "label": "Blended Scotch (Johnnie Walker Double Black)" },
+        { "need": "hart-brothers", "amount": "10 ml + 10 ml float", "label": "Hart Brothers" },
         { "need": "ginger-syrup", "amount": "15 ml", "label": "Ginger-lemon syrup" },
         { "need": "lemon-juice", "amount": "20 ml" },
         { "need": "honey", "amount": "1 tsp" }
@@ -138,7 +138,7 @@
       "garnish": "Lemon peel, ginger slice" },
     { "name": "Rob Roy", "ko": "롭 로이", "video": "Yc0jZHChvG8", "views": 570000, "base": "Whisky", "glass": "Coupe",
       "items": [
-        { "need": "scotch", "amount": "50 ml", "label": "Johnnie Walker Black Ruby" },
+        { "need": "johnnie-walker-black-ruby", "amount": "50 ml", "label": "Johnnie Walker Black Ruby" },
         { "need": "sweet-vermouth", "amount": "15 ml" },
         { "need": "bitters", "amount": "3 dashes" }
       ],
@@ -191,7 +191,7 @@
       "garnish": "Lime" },
     { "name": "Dry Martini", "ko": "드라이 마티니", "video": "g9zr8utHtdI", "views": 1960000, "base": "Gin", "glass": "Martini",
       "items": [
-        { "need": "gin", "amount": "60 ml", "label": "Beefeater, from the freezer" },
+        { "need": "beefeater", "amount": "60 ml", "label": "Beefeater, from the freezer" },
         { "need": "dry-vermouth", "amount": "10 ml" }
       ],
       "method": "Chill a mixing glass with ice and pour off the water. Stir about 50 times (30–45 s) and strain into a chilled martini glass.",
@@ -201,12 +201,12 @@
         { "need": "gin", "amount": "30 ml" },
         { "need": "lemon-juice", "amount": "15 ml" },
         { "need": "sugar-syrup", "amount": "15 ml" },
-        { "need": "sparkling-wine", "amount": "60 ml", "label": "Champagne" }
+        { "need": "champagne", "amount": "60 ml", "label": "Champagne" }
       ],
       "method": "Shake gin, lemon and syrup with ice and strain into a chilled champagne glass. Top with champagne and stir gently with a bar spoon." },
     { "name": "Daiquiri", "ko": "다이키리", "video": "BjO3FpVMS38", "views": 250000, "base": "Rum", "glass": "Coupe",
       "items": [
-        { "need": "white-rum", "amount": "45 ml", "label": "Havana Club 3 Años" },
+        { "need": "havana-club-3", "amount": "45 ml", "label": "Havana Club 3 Años" },
         { "need": "lime-juice", "amount": "20 ml" },
         { "need": "sugar-syrup", "amount": "12 ml", "label": "Rich sugar syrup" }
       ],
@@ -234,7 +234,7 @@
       "note": "Fresh pineapple beats piña colada mix; leave out the rum for a kid-friendly version." },
     { "name": "Moscow Mule", "ko": "모스코 뮬", "video": "qJUsXI36Cp0", "views": 230000, "base": "Vodka", "glass": "Mug",
       "items": [
-        { "need": "vodka", "amount": "60 ml", "label": "Ukrainian vodka" },
+        { "need": "ukrainian-vodka", "amount": "60 ml", "label": "Ukrainian vodka" },
         { "need": "lime-juice", "amount": "7.5–15 ml" },
         { "need": "ginger-beer", "amount": "120–180 ml" }
       ],
@@ -288,7 +288,7 @@
       "note": "Non-alcoholic lager works too." },
     { "name": "Hwayo Tonic", "ko": "화요토닉", "video": "8C3zGN5s3wA", "date": "2026-11-26", "views": 82000, "base": "Soju", "glass": "Rocks",
       "items": [
-        { "need": "soju", "amount": "1 part", "label": "Hwayo" },
+        { "need": "hwayo", "amount": "1 part", "label": "Hwayo" },
         { "need": "tonic-water", "amount": "2 parts" }
       ],
       "method": "Build over ice, squeeze in a lemon wedge." },
@@ -317,21 +317,21 @@
       "garnish": "Lime wedge" },
     { "name": "Strawberry Yogurt Milkis", "ko": "딸기 요구르트 밀키스", "video": "EEGbGeysnUY", "date": "2026-11-18", "views": 260000, "base": "Soju", "glass": "Pitcher",
       "items": [
-        { "need": "fruit-soju", "amount": "375 ml", "label": "Strawberry soju" },
+        { "need": "strawberry-soju", "amount": "375 ml", "label": "Strawberry soju" },
         { "need": "yogurt-drink", "amount": "160 ml" },
         { "need": "milkis", "amount": "250 ml" }
       ],
       "method": "Mix in a pitcher." },
     { "name": "Peach Tea Soju", "ko": "피치 티 소주", "video": "EEGbGeysnUY", "date": "2026-11-18", "views": 260000, "base": "Soju", "glass": "Rocks",
       "items": [
-        { "need": "fruit-soju", "amount": "2 parts", "label": "Peach soju" },
+        { "need": "peach-soju", "amount": "2 parts", "label": "Peach soju" },
         { "need": "peach-iced-tea", "amount": "1 part" }
       ],
       "method": "Stir over ice.",
       "garnish": "Lemon" },
     { "name": "Honey Lemon Plum Soju", "ko": "허니 레몬 자두 소주", "video": "EEGbGeysnUY", "date": "2026-11-18", "views": 260000, "base": "Soju", "glass": "Rocks",
       "items": [
-        { "need": "fruit-soju", "amount": "3 parts", "label": "Plum soju" },
+        { "need": "plum-soju", "amount": "3 parts", "label": "Plum soju" },
         { "need": "lemon-juice", "amount": "1 part" },
         { "need": "honey-syrup", "amount": "1 part" }
       ],
@@ -340,7 +340,7 @@
     { "name": "Green Gradient", "ko": "그린 그라데이션", "video": "EEGbGeysnUY", "date": "2026-11-18", "views": 260000, "base": "Soju", "glass": "Highball",
       "items": [
         { "need": "pineapple-juice", "amount": "120 ml" },
-        { "need": "fruit-soju", "amount": "45 ml", "label": "Green grape soju" },
+        { "need": "green-grape-soju", "amount": "45 ml", "label": "Green grape soju" },
         { "need": "sports-drink", "amount": "60 ml" }
       ],
       "method": "Layer over ice in this order." },
@@ -376,7 +376,7 @@
       "garnish": "Lemon and orange slices" },
     { "name": "Merlot Grapefruit", "ko": "가성비 와인 칵테일", "video": "jj9x1hVLdRs", "date": "2026-10-25", "views": 240000, "base": "Wine", "glass": "Rocks",
       "items": [
-        { "need": "red-wine", "amount": "150 ml", "label": "Merlot" },
+        { "need": "merlot", "amount": "150 ml", "label": "Merlot" },
         { "need": "grapefruit-juice", "amount": "45 ml" },
         { "need": "lime-juice", "amount": "10 ml" },
         { "need": "sugar-syrup", "amount": "15 ml" }
@@ -411,7 +411,7 @@
       "method": "Rim the glass with flaky salt, fill with ice, add tequila, lime and sauce, stir, top up with Coca-Cola." },
     { "name": "Hwayo Ginger Highball", "ko": "화요25 진저 하이볼", "video": "ls7pF4O-8lA", "date": "2026-09-26", "views": 150000, "base": "Soju", "glass": "Highball",
       "items": [
-        { "need": "soju", "amount": "50 ml", "label": "Hwayo 25" },
+        { "need": "hwayo-25", "amount": "50 ml", "label": "Hwayo 25" },
         { "need": "lemon-juice", "amount": "5 ml" },
         { "need": "ginger-ale", "amount": "100 ml" },
         { "need": "soda-water", "amount": "50 ml" },
@@ -421,7 +421,7 @@
       "garnish": "Lemon peel" },
     { "name": "Baekje Soju Daisy", "ko": "백제소주 데이지", "video": "ls7pF4O-8lA", "date": "2026-09-26", "views": 150000, "base": "Soju", "glass": "Rocks",
       "items": [
-        { "need": "soju", "amount": "45 ml", "label": "Baekje Soju 45" },
+        { "need": "baekje-soju-45", "amount": "45 ml", "label": "Baekje Soju 45" },
         { "need": "triple-sec", "amount": "10 ml" },
         { "need": "lemon-juice", "amount": "20 ml" },
         { "need": "grenadine", "amount": "5 ml" },
@@ -431,7 +431,7 @@
       "garnish": "Orange peel" },
     { "name": "Galbae Sujeonggwa Highball", "ko": "갈배 수정과 하이볼", "video": "sXpNATEjRLA", "date": "2026-09-24", "views": 300000, "base": "Soju", "glass": "Highball",
       "items": [
-        { "need": "soju", "amount": "50 ml", "label": "Hwayo 25" },
+        { "need": "hwayo-25", "amount": "50 ml", "label": "Hwayo 25" },
         { "need": "pear-juice", "amount": "60 ml" },
         { "need": "sujeonggwa", "amount": "30 ml" },
         { "need": "lemon-juice", "amount": "5 ml" },
@@ -441,7 +441,7 @@
       "garnish": "Pear slice" },
     { "name": "Galbae Sujeonggwa Sour", "ko": "갈배 수정과 사워", "video": "sXpNATEjRLA", "date": "2026-09-24", "views": 300000, "base": "Soju", "glass": "Coupe",
       "items": [
-        { "need": "soju", "amount": "40 ml", "label": "Hwayo 41" },
+        { "need": "hwayo-41", "amount": "40 ml", "label": "Hwayo 41" },
         { "need": "pear-juice", "amount": "30 ml" },
         { "need": "sujeonggwa", "amount": "15 ml" },
         { "need": "lemon-juice", "amount": "10 ml" },
@@ -498,7 +498,7 @@
       "method": "Torch 4 thin sugared green-apple slices, cool, lightly muddle with the vodka, add the rest, shake with ice, double strain." },
     { "name": "Corona Long Island", "ko": "한방에 보내버리는 맥주", "video": "6nFUon0ZDJ4", "date": "2026-09-01", "views": 1310000, "base": "Beer", "glass": "Bottle",
       "items": [
-        { "need": "lager", "amount": "½ bottle", "label": "Corona, half drunk" },
+        { "need": "corona", "amount": "½ bottle", "label": "Corona, half drunk" },
         { "need": "gin", "amount": "15 ml" },
         { "need": "vodka", "amount": "15 ml" },
         { "need": "tequila-blanco", "amount": "15 ml", "label": "Silver tequila" },
@@ -533,7 +533,7 @@
       "items": [
         { "need": "sugar-syrup", "amount": "1.5 tsp", "label": "Cane syrup (Canadou)" },
         { "need": "lime-juice", "amount": "A few drops", "label": "Lime disc cut from the side, squeezed" },
-        { "need": "rum", "amount": "45 ml", "label": "Mildam" }
+        { "need": "mildam", "amount": "45 ml", "label": "Mildam" }
       ],
       "method": "Add cane syrup to a rocks glass, squeeze in a few drops of lime, add the rum and stir well." },
     { "name": "Peach Lassi", "ko": "복숭아 라씨", "video": "arn9KjB6E4I", "date": "2026-08-09", "views": 510000, "base": "Vodka", "glass": "Highball",
@@ -579,7 +579,7 @@
       "garnish": "Remaining plum, sliced" },
     { "name": "Cacao Fizz", "ko": "카카오 피즈", "video": "39WmcM2AcEk", "date": "2026-07-23", "views": 170000, "base": "Liqueur", "glass": "Highball",
       "items": [
-        { "need": "creme-de-cacao", "amount": "45 ml", "label": "Brown crème de cacao (De Kuyper)" },
+        { "need": "de-kuyper-cacao-brown", "amount": "45 ml", "label": "Brown crème de cacao (De Kuyper)" },
         { "need": "lemon-juice", "amount": "20 ml" },
         { "need": "sugar-syrup", "amount": "1 tsp", "label": "Cane sugar syrup (Canadou)" },
         { "need": "soda-water", "amount": "Top up" }
@@ -610,7 +610,7 @@
       "items": [
         { "need": "bourbon", "amount": "50 ml" },
         { "need": "banana-liqueur", "amount": "15 ml" },
-        { "need": "fernet", "amount": "7.5 ml", "label": "Fernet-Branca" },
+        { "need": "fernet-branca", "amount": "7.5 ml", "label": "Fernet-Branca" },
         { "need": "bitters", "amount": "2 dashes" }
       ],
       "method": "Stir with ice in a mixing glass and strain into a cocktail glass.",
@@ -665,13 +665,13 @@
       "garnish": "Pineapple, cherry" },
     { "name": "Fernet & Coke Shot", "ko": "퍼넷 콜라 샷", "video": "g2-wl0K6NNQ", "date": "2026-06-26", "views": 470000, "base": "Liqueur", "glass": "Shot",
       "items": [
-        { "need": "fernet", "amount": "1 part", "label": "Fernet-Branca" },
+        { "need": "fernet-branca", "amount": "1 part", "label": "Fernet-Branca" },
         { "need": "cola", "amount": "1 part" }
       ],
       "method": "Pour equal parts into a shot glass." },
     { "name": "Fernet & Coke", "ko": "퍼넷 콜라", "video": "g2-wl0K6NNQ", "date": "2026-06-26", "views": 470000, "base": "Liqueur", "glass": "Rocks",
       "items": [
-        { "need": "fernet", "amount": "45 ml", "label": "Fernet-Branca" },
+        { "need": "fernet-branca", "amount": "45 ml", "label": "Fernet-Branca" },
         { "need": "cola", "amount": "105 ml" }
       ],
       "method": "Build over ice in a rocks glass.",
@@ -689,14 +689,14 @@
       "garnish": "Fine sugar rim, long orange or lemon peel" },
     { "name": "Jim Beam Cola Highball", "ko": "짐빔 펩제라 하이볼", "video": "szKsOvcCgpo", "date": "2026-06-19", "views": 180000, "base": "Whisky", "glass": "Highball",
       "items": [
-        { "need": "bourbon", "amount": "1 part", "label": "Jim Beam" },
+        { "need": "jim-beam", "amount": "1 part", "label": "Jim Beam" },
         { "need": "cola", "amount": "3 parts", "label": "Pepsi Zero" }
       ],
       "method": "Build over ice in a highball glass.",
       "garnish": "Lime (optional)" },
     { "name": "Bourbon Collins", "ko": "짐빔 버번 콜린스", "video": "szKsOvcCgpo", "date": "2026-06-19", "views": 180000, "base": "Whisky", "glass": "Highball",
       "items": [
-        { "need": "bourbon", "amount": "60 ml", "label": "Jim Beam" },
+        { "need": "jim-beam", "amount": "60 ml", "label": "Jim Beam" },
         { "need": "lemon-juice", "amount": "22.5 ml" },
         { "need": "sugar-syrup", "amount": "15 ml" },
         { "need": "bitters", "amount": "2 dashes" },
@@ -745,7 +745,7 @@
         { "need": "grenadine", "amount": "10 ml", "label": "Grenadine (red layer)" },
         { "need": "lemon-juice", "amount": "7.5 ml", "label": "Lemon juice (red layer)" },
         { "need": "soda-water", "amount": "30 ml", "label": "Soda water (red layer)" },
-        { "need": "soju", "amount": "30 ml", "label": "Hwayo 41 (clear layer)" },
+        { "need": "hwayo-41", "amount": "30 ml", "label": "Hwayo 41 (clear layer)" },
         { "need": "soda-water", "amount": "30 ml", "label": "Soda water (clear layer)" }
       ],
       "method": "Mix the blue layer in a rocks glass and add ice. Float the red layer, then the clear layer. Stir before drinking." },
@@ -780,7 +780,7 @@
     { "name": "Brandy Alexander", "ko": "브랜디 알렉산더", "video": "-drya6aOv60", "date": "2026-06-09", "views": 250000, "base": "Brandy", "glass": "Coupe",
       "items": [
         { "need": "brandy", "amount": "35 ml" },
-        { "need": "chocolate-liqueur", "amount": "25 ml", "label": "Mozart Dark" },
+        { "need": "mozart-dark", "amount": "25 ml", "label": "Mozart Dark" },
         { "need": "whipping-cream", "amount": "30 ml" },
         { "need": "demerara-syrup", "amount": "1 tsp" }
       ],
@@ -798,7 +798,7 @@
       "method": "Blend with 9 ice cubes (2.5–3 cm) and pour into a glass." },
     { "name": "Bokbunja Highball", "ko": "복분자 하이볼", "video": "9tKosASL2RQ", "date": "2026-06-05", "views": 150000, "base": "Wine", "glass": "Highball",
       "items": [
-        { "need": "bokbunja", "amount": "75 ml", "label": "Bokbunja wine (Boonza)" },
+        { "need": "boonza", "amount": "75 ml", "label": "Bokbunja wine (Boonza)" },
         { "need": "lemon-juice", "amount": "7 ml" },
         { "need": "sugar-syrup", "amount": "10 ml" },
         { "need": "soda-water", "amount": "90 ml" }
@@ -882,7 +882,7 @@
       "garnish": "Lemon wheel" },
     { "name": "Aperol Corona", "ko": "아페롤 코로나", "video": "VNy5TXwUVug", "date": "2026-05-11", "views": 460000, "base": "Beer", "glass": "Bottle",
       "items": [
-        { "need": "lager", "amount": "1 bottle, minus 75 ml", "label": "Corona" },
+        { "need": "corona", "amount": "1 bottle, minus 75 ml", "label": "Corona" },
         { "need": "aperol", "amount": "60 ml" },
         { "need": "lime-juice", "amount": "15 ml" },
         { "need": "orange-bitters", "amount": "1 dash (optional)" }
@@ -923,8 +923,8 @@
       "items": [
         { "need": "green-grapes", "amount": "5" },
         { "need": "lime-juice", "amount": "20 ml" },
-        { "need": "fruit-soju", "amount": "60 ml", "label": "Green grape soju (청포도에이슬)" },
-        { "need": "sparkling-wine", "amount": "60 ml", "label": "Prosecco" },
+        { "need": "green-grape-eslu", "amount": "60 ml", "label": "Green grape soju (청포도에이슬)" },
+        { "need": "prosecco", "amount": "60 ml", "label": "Prosecco" },
         { "need": "soda-water", "amount": "20 ml" }
       ],
       "method": "Muddle the grapes, add lime and soju, shake with ice and strain into a wine glass over ice; add prosecco and soda and stir gently.",
@@ -932,7 +932,7 @@
       "note": "Fairly dry; for more sweetness add 5–10 ml sugar syrup or use a sweet sparkling wine." },
     { "name": "Limoncello Corona", "ko": "코로나 리몬첼로", "video": "4z8hmvsuvaI", "date": "2026-04-20", "views": 3240000, "base": "Beer", "glass": "Rocks",
       "items": [
-        { "need": "lager", "amount": "1 bottle", "label": "Corona" },
+        { "need": "corona", "amount": "1 bottle", "label": "Corona" },
         { "need": "limoncello", "amount": "60 ml" },
         { "need": "mint", "amount": "To taste", "label": "Spearmint" },
         { "need": "soda-water", "amount": "Top up" }
@@ -941,7 +941,7 @@
       "garnish": "Lemon slice" },
     { "name": "Ruby Floating Highball", "ko": "루비 플로팅 하이볼", "video": "kB10vK6m6T0", "date": "2026-04-15", "views": 62000, "base": "Whisky", "glass": "Highball",
       "items": [
-        { "need": "scotch", "amount": "30 ml", "label": "Johnnie Walker Black Ruby" },
+        { "need": "johnnie-walker-black-ruby", "amount": "30 ml", "label": "Johnnie Walker Black Ruby" },
         { "need": "soda-water", "amount": "90 ml" },
         { "need": "blackberry-syrup", "amount": "5 ml" }
       ],
@@ -963,7 +963,7 @@
       "garnish": "Lime wedge" },
     { "name": "Cement Mixer", "ko": "시멘트 믹서", "video": "NNUKV2dk_js", "date": "2026-04-10", "views": 5350000, "base": "Liqueur", "glass": "Shot",
       "items": [
-        { "need": "irish-cream", "amount": "1 part", "label": "Baileys" },
+        { "need": "baileys", "amount": "1 part", "label": "Baileys" },
         { "need": "lime-juice", "amount": "1 part", "label": "Fresh lime juice" }
       ],
       "method": "Pour both into a shot glass." },
@@ -982,7 +982,7 @@
       "items": [
         { "need": "gin", "amount": "45 ml", "label": "London dry gin" },
         { "need": "sweet-vermouth", "amount": "45 ml" },
-        { "need": "maraschino-liqueur", "amount": "1 tsp", "label": "Luxardo Maraschino" },
+        { "need": "luxardo-maraschino", "amount": "1 tsp", "label": "Luxardo Maraschino" },
         { "need": "orange-bitters", "amount": "2 dashes" }
       ],
       "method": "Stir with ice and strain into a cocktail glass.",
@@ -990,7 +990,7 @@
     { "name": "Limoncello Highball", "ko": "리몬첼로 하이볼", "video": "RP00b3cKVcU", "date": "2026-03-23", "views": 370000, "base": "Liqueur", "glass": "Highball",
       "items": [
         { "need": "lemon-juice", "amount": "¼ lemon, muddled", "label": "Fresh lemon" },
-        { "need": "limoncello", "amount": "40 ml", "label": "Pallini Limoncello" },
+        { "need": "pallini-limoncello", "amount": "40 ml", "label": "Pallini Limoncello" },
         { "need": "bitters", "amount": "2 dashes" },
         { "need": "soda-water", "amount": "105 ml" }
       ],
@@ -999,14 +999,14 @@
     { "name": "Black Velvet", "ko": "블랙 벨벳", "video": "oWuRpadnXRY", "date": "2026-03-16", "views": 510000, "base": "Beer", "glass": "Flute",
       "items": [
         { "need": "sparkling-wine", "amount": "1 part" },
-        { "need": "stout", "amount": "1 part", "label": "Guinness" }
+        { "need": "guinness", "amount": "1 part", "label": "Guinness" }
       ],
       "method": "Pour sparkling wine into a champagne glass, then the Guinness." },
     { "name": "Violet Spritz", "ko": "바이올렛 스프리츠", "video": "h_TJ_U6NMIA", "date": "2026-03-14", "views": 350000, "base": "Wine", "glass": "Rocks",
       "items": [
         { "need": "violet-liqueur", "amount": "20 ml" },
         { "need": "absinthe", "amount": "2.5 ml" },
-        { "need": "sparkling-wine", "amount": "90 ml", "label": "Prosecco" },
+        { "need": "prosecco", "amount": "90 ml", "label": "Prosecco" },
         { "need": "soda-water", "amount": "20–30 ml" }
       ],
       "method": "Build over ice in a large rocks glass and lift gently once or twice with a bar spoon.",
@@ -1043,29 +1043,29 @@
       "garnish": "Lemon peel" },
     { "name": "B-52", "ko": "B-52", "video": "Ffaed_q7TSg", "date": "2026-03-06", "views": 3260000, "base": "Liqueur", "glass": "Shot",
       "items": [
-        { "need": "coffee-liqueur", "amount": "1 part", "label": "Kahlúa" },
-        { "need": "irish-cream", "amount": "1 part", "label": "Baileys" },
+        { "need": "kahlua", "amount": "1 part", "label": "Kahlúa" },
+        { "need": "baileys", "amount": "1 part", "label": "Baileys" },
         { "need": "grand-marnier", "amount": "1 part", "label": "Grand Marnier" }
       ],
       "method": "Layer in a shot glass in this order." },
     { "name": "B-55", "ko": "B-55", "video": "Ffaed_q7TSg", "date": "2026-03-06", "views": 3260000, "base": "Liqueur", "glass": "Shot",
       "items": [
-        { "need": "coffee-liqueur", "amount": "1 part", "label": "Kahlúa" },
-        { "need": "irish-cream", "amount": "1 part", "label": "Baileys" },
+        { "need": "kahlua", "amount": "1 part", "label": "Kahlúa" },
+        { "need": "baileys", "amount": "1 part", "label": "Baileys" },
         { "need": "absinthe", "amount": "1 part" }
       ],
       "method": "Layer in a shot glass in this order." },
     { "name": "Colorado Bulldog", "ko": "콜로라도 불독", "video": "Cm9CAtCV9Wk", "date": "2026-02-28", "views": 450000, "base": "Vodka", "glass": "Highball",
       "items": [
         { "need": "vodka", "amount": "30 ml" },
-        { "need": "coffee-liqueur", "amount": "30 ml", "label": "Kahlúa" },
+        { "need": "kahlua", "amount": "30 ml", "label": "Kahlúa" },
         { "need": ["whipping-cream", "milk"], "amount": "30 ml", "label": "Cream or milk" },
         { "need": "cola", "amount": "Top up" }
       ],
       "method": "Shake vodka and Kahlúa briefly with ice and strain into an ice-filled highball glass. Add cream or milk and top with cola." },
     { "name": "Soju Martini", "ko": "소주 마티니", "video": "IVxZrAEkNAA", "date": "2026-02-26", "views": 340000, "base": "Soju", "glass": "Martini",
       "items": [
-        { "need": "soju", "amount": "50 ml", "label": "Baekje distilled soju" },
+        { "need": "baekje-soju", "amount": "50 ml", "label": "Baekje distilled soju" },
         { "need": "dry-vermouth", "amount": "12 ml" },
         { "need": "elderflower-liqueur", "amount": "5 ml", "label": "St-Germain" }
       ],
@@ -1089,16 +1089,16 @@
         { "need": "matcha", "amount": "1 tsp" },
         { "need": "hot-water", "amount": "60 ml" },
         { "need": "vodka", "amount": "30 ml" },
-        { "need": "creme-de-cacao", "amount": "7.5 ml", "label": "White crème de cacao" },
+        { "need": "creme-de-cacao-white", "amount": "7.5 ml", "label": "White crème de cacao" },
         { "need": "sugar-syrup", "amount": "5 ml (optional)" },
         { "need": "saline-solution", "amount": "2 drops (optional)" }
       ],
       "method": "Whisk the matcha into the hot water, then shake with the rest over ice and strain into a martini glass." },
     { "name": "Midori Layered Shot", "ko": "원샷 칵테일", "video": "tmslzYUlJno", "date": "2026-02-17", "views": 3040000, "base": "Liqueur", "glass": "Shot",
       "items": [
-        { "need": "coffee-liqueur", "amount": "1 part", "label": "Kahlúa" },
-        { "need": "melon-liqueur", "amount": "1 part", "label": "Midori" },
-        { "need": "irish-cream", "amount": "1 part", "label": "Baileys" },
+        { "need": "kahlua", "amount": "1 part", "label": "Kahlúa" },
+        { "need": "midori", "amount": "1 part", "label": "Midori" },
+        { "need": "baileys", "amount": "1 part", "label": "Baileys" },
         { "need": "whipping-cream", "amount": "A few drops" }
       ],
       "method": "Layer in a shot glass in this order; add a few drops of cream to the Baileys." },
@@ -1123,7 +1123,7 @@
       "garnish": "Orange slice" },
     { "name": "Apple Pucker Highball", "ko": "애플 퍼커 하이볼", "video": "NOmq5NfgVi8", "date": "2026-02-07", "views": 350000, "base": "Liqueur", "glass": "Highball",
       "items": [
-        { "need": "green-apple-liqueur", "amount": "45 ml", "label": "Apple Pucker" },
+        { "need": "apple-pucker", "amount": "45 ml", "label": "Apple Pucker" },
         { "need": "lime-juice", "amount": "15 ml" },
         { "need": "green-apple-juice", "amount": "60 ml" },
         { "need": "soda-water", "amount": "Top up" }
@@ -1139,15 +1139,15 @@
       "method": "Build over ice in a highball glass." },
     { "name": "Hondonju", "ko": "혼돈주", "video": "yhEcGS8P7Sk", "date": "2026-01-30", "views": 4390000, "base": "Makgeolli", "glass": "Wine glass",
       "items": [
-        { "need": "soju", "amount": "10 ml", "label": "Ilpoom Jinro" },
-        { "need": "makgeolli", "amount": "75 ml", "label": "Kooksoondang Wookooksaeng" },
-        { "need": "bokbunja", "amount": "30 ml", "label": "Myungjak Bokbunja" }
+        { "need": "ilpoom-jinro", "amount": "10 ml", "label": "Ilpoom Jinro" },
+        { "need": "wookooksaeng", "amount": "75 ml", "label": "Kooksoondang Wookooksaeng" },
+        { "need": "myungjak-bokbunja", "amount": "30 ml", "label": "Myungjak Bokbunja" }
       ],
       "method": "Build in a glass.",
       "note": "Wookooksaeng is sweeter than regular rice makgeolli; any brands work." },
     { "name": "Hondonju on the Rocks", "ko": "혼돈주 온더락", "video": "yhEcGS8P7Sk", "date": "2026-01-30", "views": 4390000, "base": "Makgeolli", "glass": "Rocks",
       "items": [
-        { "need": "soju", "amount": "15 ml", "label": "Distilled soju" },
+        { "need": "distilled-soju", "amount": "15 ml", "label": "Distilled soju" },
         { "need": "makgeolli", "amount": "75 ml" },
         { "need": "lemon-juice", "amount": "7 ml" },
         { "need": "bokbunja", "amount": "30 ml" }
@@ -1166,7 +1166,7 @@
     { "name": "Old Cuban", "ko": "올드 쿠반", "video": "hQydn4_mBi0", "date": "2026-01-14", "views": 180000, "base": "Rum", "glass": "Coupe",
       "items": [
         { "need": "mint", "amount": "7 leaves" },
-        { "need": ["aged-rum", "white-rum"], "amount": "45 ml", "label": "Havana Club 7 (or 3)" },
+        { "need": ["havana-club-7", "havana-club-3"], "amount": "45 ml", "label": "Havana Club 7 (or 3)" },
         { "need": "lime-juice", "amount": "22.5 ml" },
         { "need": "sugar-syrup", "amount": "15 ml", "label": "Rich sugar syrup" },
         { "need": "bitters", "amount": "2 dashes" },
@@ -1189,7 +1189,7 @@
         { "need": "sugar-cube", "amount": "1" },
         { "need": "bitters", "amount": "3 dashes" },
         { "need": "cognac", "amount": "10 ml" },
-        { "need": "sparkling-wine", "amount": "90 ml", "label": "Champagne" }
+        { "need": "champagne", "amount": "90 ml", "label": "Champagne" }
       ],
       "method": "Soak the sugar cube with bitters in a flute, add cognac and top with champagne.",
       "garnish": "Lemon peel" },
@@ -1206,7 +1206,7 @@
       "items": [
         { "need": "dark-rum", "amount": "45 ml" },
         { "need": "espresso", "amount": "1 shot (30 ml)" },
-        { "need": "coffee-liqueur", "amount": "18 ml", "label": "Mr Black" },
+        { "need": "mr-black", "amount": "18 ml", "label": "Mr Black" },
         { "need": "cinnamon-syrup", "amount": "7 ml" },
         { "need": "lime-juice", "amount": "6 ml" }
       ],
@@ -1256,7 +1256,7 @@
     { "name": "Strawberry Cream Coffee", "ko": "딸기 크림 커피", "video": "V1RGmePA30o", "date": "2025-12-14", "views": 6990000, "base": "Rum", "glass": "Rocks",
       "items": [
         { "need": "white-rum", "amount": "20 ml" },
-        { "need": "coffee-liqueur", "amount": "10 ml", "label": "Kahlua" },
+        { "need": "kahlua", "amount": "10 ml", "label": "Kahlua" },
         { "need": "espresso", "amount": "30 ml", "label": "Cooled espresso" },
         { "need": "coconut-water", "amount": "90 ml" },
         { "need": "salt", "amount": "½ pinch (optional)", "label": "Salt" },
@@ -1267,7 +1267,7 @@
     { "name": "Zombie", "ko": "좀비", "video": "OoFhiLO5C1o", "date": "2025-12-10", "views": 6550000, "base": "Rum", "glass": "Tiki",
       "items": [
         { "need": "jamaican-rum", "amount": "30 ml", "label": "Jamaican rum" },
-        { "need": "aged-rum", "amount": "30 ml", "label": "Bacardí Gold" },
+        { "need": "bacardi-gold", "amount": "30 ml", "label": "Bacardí Gold" },
         { "need": "overproof-rum", "amount": "15 ml", "label": "Ron Diaz 151" },
         { "need": "lime-juice", "amount": "22.5 ml" },
         { "need": "grapefruit-juice", "amount": "20 ml" },
@@ -1290,18 +1290,18 @@
       "note": "The salt rim is mostly for looks; it tastes better without." },
     { "name": "Polar Short Cut", "ko": "폴라 숏컷", "video": "L1KuQLTWcNA", "date": "2025-12-01", "views": 210000, "base": "Rum", "glass": "Coupe",
       "items": [
-        { "need": "aged-rum", "amount": "15 ml", "label": "Gold rum (Bacardi Gold)" },
+        { "need": "bacardi-gold", "amount": "15 ml", "label": "Gold rum (Bacardi Gold)" },
         { "need": "triple-sec", "amount": "15 ml" },
         { "need": "dry-vermouth", "amount": "15 ml" },
-        { "need": "cherry-liqueur", "amount": "15 ml", "label": "Cherry Heering" }
+        { "need": "cherry-heering", "amount": "15 ml", "label": "Cherry Heering" }
       ],
       "method": "Stir with ice in a mixing glass and strain into a cocktail glass.",
       "note": "Use Cherry Heering: De Kuyper cherry liqueur tastes like cherry candy and changes the drink." },
     { "name": "Pearl Diver", "ko": "펄 다이버", "video": "KbWKp2RKN00", "date": "2025-11-24", "views": 1470000, "base": "Rum", "glass": "Tiki",
       "items": [
-        { "need": "jamaican-rum", "amount": "15 ml", "label": "Appleton (Jamaican)" },
+        { "need": "appleton", "amount": "15 ml", "label": "Appleton (Jamaican)" },
         { "need": "dark-rum", "amount": "22.5 ml", "label": "Demerara rum (or dark rum)" },
-        { "need": "aged-rum", "amount": "45 ml", "label": "Bacardí 8" },
+        { "need": "bacardi-8", "amount": "45 ml", "label": "Bacardí 8" },
         { "need": "orange-juice", "amount": "30 ml", "label": "Fresh orange juice" },
         { "need": "lime-juice", "amount": "22.5 ml" },
         { "need": "falernum", "amount": "1.5 tsp" },
@@ -1313,7 +1313,7 @@
       "items": [
         { "need": "dark-rum", "amount": "45 ml" },
         { "need": "espresso", "amount": "1 shot (30 ml)" },
-        { "need": "coffee-liqueur", "amount": "18 ml", "label": "Mr Black" },
+        { "need": "mr-black", "amount": "18 ml", "label": "Mr Black" },
         { "need": "cinnamon-syrup", "amount": "7 ml" },
         { "need": "lime-juice", "amount": "6 ml" }
       ],
@@ -1330,7 +1330,7 @@
       "method": "Shake with ice and strain into a rocks glass over ice." },
     { "name": "Japanese Slipper", "ko": "재패니즈 슬리퍼", "video": "8Sx4NbcNL0A", "date": "2025-11-16", "views": 350000, "base": "Liqueur", "glass": "Coupe",
       "items": [
-        { "need": "melon-liqueur", "amount": "30 ml", "label": "Midori" },
+        { "need": "midori", "amount": "30 ml", "label": "Midori" },
         { "need": "triple-sec", "amount": "30 ml" },
         { "need": "lemon-juice", "amount": "15 ml" }
       ],
@@ -1338,7 +1338,7 @@
       "garnish": "Maraschino cherry" },
     { "name": "Painkiller", "ko": "페인킬러", "video": "E8UaH3emL6w", "date": "2025-11-11", "views": 1070000, "base": "Rum", "glass": "Highball",
       "items": [
-        { "need": "dark-rum", "amount": "60 ml", "label": "Navy rum" },
+        { "need": "navy-rum", "amount": "60 ml", "label": "Navy rum" },
         { "need": "pineapple-juice", "amount": "120 ml" },
         { "need": "orange-juice", "amount": "30 ml" },
         { "need": "coconut-cream", "amount": "30 ml", "label": "Cream of coconut (Coco López)" }
@@ -1369,7 +1369,7 @@
       "note": "Don't muddle the lime peel: Pepsi Zero Lime already has lime aroma and the peel oils would add bitterness." },
     { "name": "Kaoliang Mule", "ko": "고량주 칵테일", "video": "sRsIV6Qf7-E", "date": "2025-11-04", "views": 450000, "base": "Soju", "glass": "Mug",
       "items": [
-        { "need": "baijiu", "amount": "45 ml", "label": "Ttidi kaoliang" },
+        { "need": "ttidi-kaoliang", "amount": "45 ml", "label": "Ttidi kaoliang" },
         { "need": "apple-juice", "amount": "30 ml" },
         { "need": "lime-juice", "amount": "12 ml" },
         { "need": "ginger-ale", "amount": "Top up (about 90 ml)" }
@@ -1436,7 +1436,7 @@
       "garnish": "Lemon peel, expressed and twisted" },
     { "name": "Soju Oolong Tonic", "ko": "소주 칵테일", "video": "gpe4-hfWQc4", "date": "2025-10-08", "views": 440000, "base": "Soju", "glass": "Highball",
       "items": [
-        { "need": "soju", "amount": "50 ml", "label": "Green-bottle soju" },
+        { "need": "green-bottle-soju", "amount": "50 ml", "label": "Green-bottle soju" },
         { "need": "lemon-juice", "amount": "15 ml" },
         { "need": "oolong-tea", "amount": "15 ml" },
         { "need": "sugar-syrup", "amount": "10 ml" },
@@ -1445,7 +1445,7 @@
       "method": "Shake soju, lemon juice, oolong tea and syrup with ice, strain into a highball glass and top with tonic water." },
     { "name": "Aged Rum & Orange", "ko": "오렌지 착즙 칵테일", "video": "kE3y0nGp44M", "date": "2025-10-07", "views": 390000, "base": "Rum", "glass": "Coupe",
       "items": [
-        { "need": "aged-rum", "amount": "30 ml", "label": "Havana Club 7" },
+        { "need": "havana-club-7", "amount": "30 ml", "label": "Havana Club 7" },
         { "need": "triple-sec", "amount": "30 ml" },
         { "need": "orange-juice", "amount": "22.5 ml", "label": "Fresh orange juice" },
         { "need": "bitters", "amount": "3 dashes" },
@@ -1464,7 +1464,7 @@
       "garnish": "Lemon slice or peel" },
     { "name": "Absinthe Southside", "ko": "압생트 칵테일", "video": "bATRNSBwqsI", "date": "2025-09-30", "views": 580000, "base": "Gin", "glass": "Coupe",
       "items": [
-        { "need": "gin", "amount": "50 ml", "label": "Tanqueray No. Ten" },
+        { "need": "tanqueray-no-ten", "amount": "50 ml", "label": "Tanqueray No. Ten" },
         { "need": "absinthe", "amount": "5 ml" },
         { "need": "sugar-syrup", "amount": "15 ml" },
         { "need": "lime-juice", "amount": "22.5 ml" },
@@ -1484,7 +1484,7 @@
     { "name": "White Russian", "ko": "화이트 러시안", "video": "nYKbSbTqMF4", "date": "2025-09-19", "views": 780000, "base": "Vodka", "glass": "Rocks",
       "items": [
         { "need": "vodka", "amount": "60 ml" },
-        { "need": "coffee-liqueur", "amount": "30 ml", "label": "Kahlúa" },
+        { "need": "kahlua", "amount": "30 ml", "label": "Kahlúa" },
         { "need": "whipping-cream", "amount": "Float", "label": "Lightly whipped cream" }
       ],
       "method": "Stir vodka and Kahlúa over ice in a rocks glass, then float whipped cream on top.",
@@ -1492,7 +1492,7 @@
     { "name": "Death in the Afternoon", "ko": "데스 인 디 애프터눈", "video": "r3RcPqt8E3A", "date": "2025-09-17", "views": 1050000, "base": "Wine", "glass": "Flute",
       "items": [
         { "need": "absinthe", "amount": "⅓ glass" },
-        { "need": "sparkling-wine", "amount": "Top up", "label": "Champagne" }
+        { "need": "champagne", "amount": "Top up", "label": "Champagne" }
       ],
       "method": "Pour absinthe into a champagne glass, then slowly top with chilled champagne so it turns cloudy." },
     { "name": "Windex", "ko": "윈덱스", "video": "9sl9ntbtn4Y", "date": "2025-09-13", "views": 4840000, "base": "Vodka", "glass": "Martini",
@@ -1552,7 +1552,7 @@
       "garnish": "Lemon" },
     { "name": "Gasoline", "ko": "휘발유 칵테일", "video": "f9YzjvVaFfw", "date": "2025-08-02", "views": 360000, "base": "Gin", "glass": "Coupe",
       "items": [
-        { "need": "gin", "amount": "45 ml", "label": "Engine gin" },
+        { "need": "engine-gin", "amount": "45 ml", "label": "Engine gin" },
         { "need": "dry-vermouth", "amount": "30 ml" },
         { "need": "creme-de-cassis", "amount": "15 ml" },
         { "need": "kirsch", "amount": "5 ml" }
@@ -1572,7 +1572,7 @@
       "garnish": "Lemon slice" },
     { "name": "Midori Orange", "ko": "미도리 오렌지", "video": "AZ5jR81UOes", "date": "2025-07-30", "views": 230000, "base": "Liqueur", "glass": "Highball",
       "items": [
-        { "need": "melon-liqueur", "amount": "1 part", "label": "Midori" },
+        { "need": "midori", "amount": "1 part", "label": "Midori" },
         { "need": "orange-juice", "amount": "1 part" },
         { "need": "sparkling-wine", "amount": "1 part" }
       ],
@@ -1580,31 +1580,31 @@
       "garnish": "Orange slice" },
     { "name": "Midori Cranberry", "ko": "미도리 크렌베리", "video": "csOR1aExYe4", "date": "2025-07-26", "views": 420000, "base": "Liqueur", "glass": "Highball",
       "items": [
-        { "need": "melon-liqueur", "amount": "1 part", "label": "Midori" },
+        { "need": "midori", "amount": "1 part", "label": "Midori" },
         { "need": "cranberry-juice", "amount": "3–4 parts" }
       ],
       "method": "Build over ice.",
       "garnish": "Lime piece" },
     { "name": "Midori Mint", "ko": "미도리 민트", "video": "bto726jQyio", "date": "2025-07-26", "views": 700000, "base": "Liqueur", "glass": "Highball",
       "items": [
-        { "need": "melon-liqueur", "amount": "30 ml", "label": "Midori" },
-        { "need": "creme-de-menthe", "amount": "10 ml", "label": "Green crème de menthe" },
+        { "need": "midori", "amount": "30 ml", "label": "Midori" },
+        { "need": "creme-de-menthe-green", "amount": "10 ml", "label": "Green crème de menthe" },
         { "need": "lemon-lime-soda", "amount": "Top up (3–4× the liqueurs)" }
       ],
       "method": "Build over ice in a highball glass." },
     { "name": "French 77", "ko": "생제르맹 칵테일", "video": "2Z94EHbP54g", "date": "2025-07-25", "views": 380000, "base": "Liqueur", "glass": "Flute",
       "items": [
         { "need": "elderflower-liqueur", "amount": "30 ml", "label": "St-Germain" },
-        { "need": "gin", "amount": "10 ml", "label": "Bombay Sapphire" },
+        { "need": "bombay-sapphire", "amount": "10 ml", "label": "Bombay Sapphire" },
         { "need": "lemon-juice", "amount": "10 ml" },
-        { "need": "sparkling-wine", "amount": "75 ml", "label": "Champagne" }
+        { "need": "champagne", "amount": "75 ml", "label": "Champagne" }
       ],
       "method": "Shake St-Germain, gin and lemon juice with ice, strain into a champagne glass and top with champagne." },
     { "name": "Bourbon Cherry", "ko": "버번 체리", "video": "TbwKoOkR5_Y", "date": "2025-07-23", "views": 340000, "base": "Whisky", "glass": "Rocks",
       "items": [
         { "need": "bourbon", "amount": "45 ml" },
         { "need": "cherry-liqueur", "amount": "20 ml" },
-        { "need": "maraschino-liqueur", "amount": "½ tsp", "label": "Luxardo Maraschino" },
+        { "need": "luxardo-maraschino", "amount": "½ tsp", "label": "Luxardo Maraschino" },
         { "need": "orange-bitters", "amount": "2 dashes" }
       ],
       "method": "Stir with ice and strain into a rocks glass over ice.",
@@ -1708,7 +1708,7 @@
       "note": "Stand-in for the original Bacardi Limón version (not sold in Korea); the original rims with Rokz salt instead of sugar and adds salmon caviar." },
     { "name": "Engine Gin Cocktail", "ko": "엔진 진 칵테일", "video": "BCilqCMx1ls", "date": "2025-06-28", "views": 1110000, "base": "Gin", "glass": "Martini",
       "items": [
-        { "need": "gin", "amount": "30 ml", "label": "Engine gin" },
+        { "need": "engine-gin", "amount": "30 ml", "label": "Engine gin" },
         { "need": "scotch", "amount": "30 ml", "label": "Blended Scotch" },
         { "need": "sweet-vermouth", "amount": "30 ml" },
         { "need": "orange-bitters", "amount": "1 dash" },
@@ -1728,7 +1728,7 @@
       "items": [
         { "need": "scotch", "amount": "30 ml", "label": "Blended Scotch" },
         { "need": "gin", "amount": "15 ml", "label": "London dry gin" },
-        { "need": "creme-de-cacao", "amount": "22.5 ml", "label": "Crème de cacao (brown)" },
+        { "need": "creme-de-cacao-brown", "amount": "22.5 ml", "label": "Crème de cacao (brown)" },
         { "need": "whipping-cream", "amount": "22.5 ml" }
       ],
       "method": "Shake with ice and strain into a cocktail glass.",
@@ -1749,7 +1749,7 @@
       "note": "Shaking warm without ice builds more foam for a softer texture." },
     { "name": "Limoncello Spritz", "ko": "리몬첼로 스프리츠", "video": "XcQ8sveqN3E", "date": "2025-06-09", "views": 340000, "base": "Wine", "glass": "Wine glass",
       "items": [
-        { "need": "sparkling-wine", "amount": "4 parts", "label": "Prosecco" },
+        { "need": "prosecco", "amount": "4 parts", "label": "Prosecco" },
         { "need": "limoncello", "amount": "2–3 parts" },
         { "need": "soda-water", "amount": "1 part" }
       ],
@@ -1780,7 +1780,7 @@
       "garnish": "Straw in the centre, lemon peel" },
     { "name": "Aged Rum Tiki Sour", "ko": "럼 티키 사워", "video": "K-iZa5G-1_4", "date": "2025-05-30", "views": 500000, "base": "Rum", "glass": "Tiki",
       "items": [
-        { "need": "aged-rum", "amount": "50 ml", "label": "Bacardí 8" },
+        { "need": "bacardi-8", "amount": "50 ml", "label": "Bacardí 8" },
         { "need": "pineapple-juice", "amount": "20 ml" },
         { "need": "lemon-juice", "amount": "20 ml" },
         { "need": "orgeat", "amount": "15 ml" },
@@ -1827,7 +1827,7 @@
       "items": [
         { "need": "mezcal", "amount": "22.5 ml" },
         { "need": "cognac", "amount": "22.5 ml" },
-        { "need": "maraschino-liqueur", "amount": "15 ml", "label": "Luxardo Maraschino" },
+        { "need": "luxardo-maraschino", "amount": "15 ml", "label": "Luxardo Maraschino" },
         { "need": "punt-e-mes", "amount": "30 ml", "label": "Punt e Mes" },
         { "need": "peychauds-bitters", "amount": "2 dashes" }
       ],
@@ -1852,7 +1852,7 @@
       "garnish": "Orange, cherry (optional)" },
     { "name": "Kaoliang Beer", "ko": "고량주 맥주", "video": "BxprAW3KlFo", "date": "2025-04-26", "views": 3620000, "base": "Beer", "glass": "Beer glass",
       "items": [
-        { "need": "baijiu", "amount": "1 part", "label": "Kaoliang" },
+        { "need": "kaoliang", "amount": "1 part", "label": "Kaoliang" },
         { "need": "lager", "amount": "1–6 parts", "label": "Beer" }
       ],
       "method": "Put one ice cube in a small beer glass, add kaoliang and beer and swirl." },
@@ -1877,7 +1877,7 @@
       "note": "DeKuyper or Bols elderflower is sweeter and more direct, but fine as a budget option." },
     { "name": "Blue Kaoliang", "ko": "파란색 고량주 칵테일", "video": "2KhsaiWbHtc", "date": "2025-04-18", "views": 390000, "base": "Soju", "glass": "Highball",
       "items": [
-        { "need": "baijiu", "amount": "22.5 ml", "label": "Ttidi kaoliang" },
+        { "need": "ttidi-kaoliang", "amount": "22.5 ml", "label": "Ttidi kaoliang" },
         { "need": "lychee-liqueur", "amount": "15 ml", "label": "Kwai Feh" },
         { "need": "gin", "amount": "10 ml", "label": "Dry gin" },
         { "need": "sugar-syrup", "amount": "10 ml" },
@@ -1929,18 +1929,18 @@
       "method": "Stir with ice and strain into a chilled rocks glass. Smoke with ground coffee beans under a smoke cap for about 7 seconds, remove the cap and add ice." },
     { "name": "Sangria Cocktail", "ko": "샹그리아 칵테일", "video": "SQsv98Wr3zs", "date": "2025-03-28", "views": 1100000, "base": "Brandy", "glass": "Coupe",
       "items": [
-        { "need": "red-wine", "amount": "30 ml", "label": "Shiraz" },
+        { "need": "shiraz", "amount": "30 ml", "label": "Shiraz" },
         { "need": "cognac", "amount": "45 ml" },
         { "need": "orange-juice", "amount": "22.5 ml" },
-        { "need": "green-apple-liqueur", "amount": "15 ml", "label": "Apple Pucker" },
-        { "need": "raspberry-liqueur", "amount": "15 ml", "label": "Chambord" }
+        { "need": "apple-pucker", "amount": "15 ml", "label": "Apple Pucker" },
+        { "need": "chambord", "amount": "15 ml", "label": "Chambord" }
       ],
       "method": "Shake with ice and strain into a cocktail glass.",
       "garnish": "Orange slice or wedge" },
     { "name": "Stinger", "ko": "스팅어", "video": "6aZM78a5xi0", "date": "2025-03-23", "views": 500000, "base": "Brandy", "glass": "Rocks",
       "items": [
         { "need": "brandy", "amount": "60 ml", "label": "Cognac or brandy" },
-        { "need": "creme-de-menthe", "amount": "22.5 ml", "label": "White crème de menthe" }
+        { "need": "creme-de-menthe-white", "amount": "22.5 ml", "label": "White crème de menthe" }
       ],
       "method": "Shake with ice and strain into a rocks glass filled with crushed ice.",
       "garnish": "Mint",
@@ -1967,7 +1967,7 @@
       "note": "A twist on the calvados Jack Rose using Jack Daniel's Tennessee Apple." },
     { "name": "Hazelnut Sour", "ko": "프란젤리코 사워", "video": "hR6X_B-icgc", "date": "2025-03-16", "views": 540000, "base": "Liqueur", "glass": "Mug",
       "items": [
-        { "need": "hazelnut-liqueur", "amount": "50 ml", "label": "Frangelico" },
+        { "need": "frangelico", "amount": "50 ml", "label": "Frangelico" },
         { "need": "lime-juice", "amount": "20 ml" },
         { "need": "sugar-syrup", "amount": "About 12 ml" }
       ],
@@ -1976,7 +1976,7 @@
     { "name": "Aviation", "ko": "에비에이션", "video": "SoyPH5kryxU", "date": "2025-03-13", "views": 440000, "base": "Gin", "glass": "Coupe",
       "items": [
         { "need": "gin", "amount": "45 ml", "label": "Dry gin" },
-        { "need": "maraschino-liqueur", "amount": "15 ml", "label": "Luxardo Maraschino" },
+        { "need": "luxardo-maraschino", "amount": "15 ml", "label": "Luxardo Maraschino" },
         { "need": "lemon-juice", "amount": "15 ml" },
         { "need": "parfait-amour", "amount": "1–2 tsp" }
       ],
@@ -1985,8 +1985,8 @@
     { "name": "Mudslide", "ko": "머드슬라이드", "video": "pqNYVzUH0WA", "date": "2025-02-28", "views": 550000, "base": "Vodka", "glass": "Coupe",
       "items": [
         { "need": "vodka", "amount": "30 ml" },
-        { "need": "coffee-liqueur", "amount": "30 ml", "label": "Kahlua" },
-        { "need": "irish-cream", "amount": "30 ml", "label": "Baileys" },
+        { "need": "kahlua", "amount": "30 ml", "label": "Kahlua" },
+        { "need": "baileys", "amount": "30 ml", "label": "Baileys" },
         { "need": "whipping-cream", "amount": "45 ml" }
       ],
       "method": "Shake with ice and strain into a cocktail glass.",
@@ -2014,7 +2014,7 @@
     { "name": "Stout & Lager Mix", "ko": "믹스주", "video": "PJH9aEBmwso", "date": "2025-02-21", "views": 190000, "base": "Beer", "glass": "Beer glass",
       "items": [
         { "need": "stout", "amount": "2 parts" },
-        { "need": "lager", "amount": "1 part", "label": "Terra" }
+        { "need": "terra", "amount": "1 part", "label": "Terra" }
       ],
       "method": "Pour into a chilled beer glass and stir gently.",
       "note": "Very smooth; easy to mix with convenience-store beers." },
@@ -2043,13 +2043,13 @@
         { "need": "brandy", "amount": "15 ml" },
         { "need": "vodka", "amount": "45 ml" },
         { "need": "gin", "amount": "22.5 ml" },
-        { "need": "raspberry-liqueur", "amount": "15 ml", "label": "Chambord" }
+        { "need": "chambord", "amount": "15 ml", "label": "Chambord" }
       ],
       "method": "Stir with ice in a mixing glass and strain into a cocktail glass.",
       "note": "All spirits, no mixer: very strong. Rocks and shaken versions also exist." },
     { "name": "Cacao Sour", "ko": "카카오 사워", "video": "jYXRirp5E3Q", "date": "2025-02-12", "views": 910000, "base": "Liqueur", "glass": "Highball",
       "items": [
-        { "need": "creme-de-cacao", "amount": "45 ml", "label": "White crème de cacao" },
+        { "need": "creme-de-cacao-white", "amount": "45 ml", "label": "White crème de cacao" },
         { "need": "sugar-syrup", "amount": "15 ml" },
         { "need": "lemon-juice", "amount": "½ lemon" }
       ],
@@ -2059,7 +2059,7 @@
     { "name": "Corpse Reviver No. 1", "ko": "콥스 리바이버 No.1", "video": "zJ56fol_8rY", "date": "2025-02-09", "views": 220000, "base": "Brandy", "glass": "Coupe",
       "items": [
         { "need": "cognac", "amount": "45 ml" },
-        { "need": "apple-brandy", "amount": "22.5 ml", "label": "Calvados" },
+        { "need": "calvados", "amount": "22.5 ml", "label": "Calvados" },
         { "need": "sweet-vermouth", "amount": "22.5 ml" }
       ],
       "method": "Stir with ice and strain into a cocktail glass.",
@@ -2120,17 +2120,17 @@
       "garnish": "Lemon peel (optional)" },
     { "name": "Old Tom Maraschino Sour", "ko": "유명인의 칵테일", "video": "Y2TsP1heHhE", "date": "2025-01-22", "views": 290000, "base": "Gin", "glass": "Coupe",
       "items": [
-        { "need": "old-tom-gin", "amount": "45 ml", "label": "Old Tom gin (Hayman's)" },
+        { "need": "haymans-old-tom", "amount": "45 ml", "label": "Old Tom gin (Hayman's)" },
         { "need": "sweet-vermouth", "amount": "30 ml" },
         { "need": "lime-juice", "amount": "15 ml" },
-        { "need": "maraschino-liqueur", "amount": "10 ml", "label": "Luxardo Maraschino" }
+        { "need": "luxardo-maraschino", "amount": "10 ml", "label": "Luxardo Maraschino" }
       ],
       "method": "Shake with ice and strain into a cocktail glass.",
       "garnish": "1 maraschino cherry" },
     { "name": "Dark 'n Stormy", "ko": "다크 앤 스토미", "video": "HhaXoGcV9pc", "date": "2025-01-20", "views": 2880000, "base": "Rum", "glass": "Highball",
       "items": [
         { "need": "ginger-beer", "amount": "180 ml" },
-        { "need": "dark-rum", "amount": "60 ml", "label": "Gosling's Black Seal" }
+        { "need": "goslings", "amount": "60 ml", "label": "Gosling's Black Seal" }
       ],
       "method": "Fill a highball glass with ice, add ginger beer and float the rum on top.",
       "garnish": "Lime wedge" },
@@ -2149,7 +2149,7 @@
       "items": [
         { "need": "vodka", "amount": "⅓ glass" },
         { "need": "lemon-juice", "amount": "⅓ glass" },
-        { "need": "irish-cream", "amount": "Float to fill", "label": "Baileys" },
+        { "need": "baileys", "amount": "Float to fill", "label": "Baileys" },
         { "need": "grenadine", "amount": "2–3 drops" },
         { "need": "blue-curacao", "amount": "1 drop" }
       ],
@@ -2176,7 +2176,7 @@
       "garnish": "Lime wheel" },
     { "name": "Flaming Midori Shot", "ko": "불 칵테일", "video": "Wh8qdexGSHc", "date": "2025-01-03", "views": 3650000, "base": "Liqueur", "glass": "Shot", "hard": true,
       "items": [
-        { "need": "melon-liqueur", "amount": "1 part", "label": "Midori" },
+        { "need": "midori", "amount": "1 part", "label": "Midori" },
         { "need": "pineapple-juice", "amount": "1 part" },
         { "need": "vodka", "amount": "1 part" },
         { "need": "overproof-rum", "amount": "1 part", "label": "Ron Diaz 151" }
@@ -2208,7 +2208,7 @@
       "note": "The orange bitters make a big difference." },
     { "name": "Barley Tea Highball", "ko": "보리차 하이볼", "video": "ckPAibKKZpM", "date": "2024-12-27", "views": 2650000, "base": "Whisky", "glass": "Highball",
       "items": [
-        { "need": "scotch", "amount": "45 ml", "label": "Johnnie Walker Black" },
+        { "need": "johnnie-walker-black", "amount": "45 ml", "label": "Johnnie Walker Black" },
         { "need": "barley-tea-syrup", "amount": "15 ml", "label": "Barley tea syrup (2 honey : 1 barley tea)" },
         { "need": "lemon-juice", "amount": "15 ml" },
         { "need": "soda-water", "amount": "Top up" }
@@ -2267,7 +2267,7 @@
       "items": [
         { "need": "blueberries", "amount": "8" },
         { "need": "vodka", "amount": "40 ml" },
-        { "need": "blueberry-liqueur", "amount": "15 ml", "label": "De Kuyper Blueberry" },
+        { "need": "de-kuyper-blueberry", "amount": "15 ml", "label": "De Kuyper Blueberry" },
         { "need": "lime-juice", "amount": "½ lime" },
         { "need": "sugar-syrup", "amount": "10 ml" }
       ],
@@ -2295,7 +2295,7 @@
     { "name": "Office Worker's Favourite", "ko": "직장인이 좋아하는 3가지", "video": "gJyCv4Ff7D0", "date": "2024-11-12", "views": 1440000, "base": "Whisky", "glass": "Rocks",
       "items": [
         { "need": "scotch-peated", "amount": "60 ml" },
-        { "need": "coffee-liqueur", "amount": "15 ml", "label": "Mr Black" },
+        { "need": "mr-black", "amount": "15 ml", "label": "Mr Black" },
         { "need": "sweet-vermouth", "amount": "1 tsp" },
         { "need": "chocolate-bitters", "amount": "2 dashes" }
       ],
@@ -2328,8 +2328,8 @@
       "method": "Shake with ice and strain into a cocktail glass." },
     { "name": "Bamboo", "ko": "뱀부", "video": "Uc9Ew18w8DA", "date": "2024-10-29", "views": 600000, "base": "Wine", "glass": "Martini",
       "items": [
-        { "need": "sherry", "amount": "45 ml", "label": "Fino sherry (Tio Pepe)" },
-        { "need": "dry-vermouth", "amount": "45 ml", "label": "Dry vermouth (Noilly Prat)" },
+        { "need": "tio-pepe", "amount": "45 ml", "label": "Fino sherry (Tio Pepe)" },
+        { "need": "noilly-prat", "amount": "45 ml", "label": "Dry vermouth (Noilly Prat)" },
         { "need": "sugar-syrup", "amount": "7.5 ml" },
         { "need": "bitters", "amount": "2 dashes" },
         { "need": "orange-bitters", "amount": "2 dashes" }
@@ -2339,13 +2339,13 @@
       "note": "Fine-tune the ratio and stirring; it is a delicate drink." },
     { "name": "Saero Salgu Earl Grey Highball", "ko": "새로 살구 얼그레이 하이볼", "video": "LOnaO43nsnM", "date": "2024-08-02", "views": 2620000, "base": "Soju", "glass": "Highball",
       "items": [
-        { "need": "fruit-soju", "amount": "6 parts", "label": "Saero Salgu (apricot soju)" },
+        { "need": "saero-salgu", "amount": "6 parts", "label": "Saero Salgu (apricot soju)" },
         { "need": "earl-grey-tonic-water", "amount": "4 parts", "label": "Trevi Earl Grey tonic water" }
       ],
       "method": "Build over ice in a highball glass." },
     { "name": "Saero Salgu Coco Jelly Highball", "ko": "새로 살구 코코 젤리 하이볼", "video": "LOnaO43nsnM", "date": "2024-08-02", "views": 2620000, "base": "Soju", "glass": "Highball",
       "items": [
-        { "need": "fruit-soju", "amount": "1 part", "label": "Saero Salgu (apricot soju)" },
+        { "need": "saero-salgu", "amount": "1 part", "label": "Saero Salgu (apricot soju)" },
         { "need": "coconut-jelly-drink", "amount": "1 part", "label": "Coco Rich (peach)" },
         { "need": "tonic-water", "amount": "1 part", "label": "Trevi tonic water" }
       ],
@@ -2353,7 +2353,7 @@
     { "name": "Saero Salgu Zero Ice Bar Highball", "ko": "새로 살구 제로 아이스바 하이볼", "video": "LOnaO43nsnM", "date": "2024-08-02", "views": 2620000, "base": "Soju", "glass": "Highball",
       "items": [
         { "need": "ice-pop", "amount": "1", "label": "Zero Screw Bar (or Zero Jaws Bar / Watermelon Bar)" },
-        { "need": "fruit-soju", "amount": "1 part", "label": "Saero Salgu (apricot soju)" },
+        { "need": "saero-salgu", "amount": "1 part", "label": "Saero Salgu (apricot soju)" },
         { "need": "lemon-lime-soda", "amount": "2 parts", "label": "Chilsung Cider Zero" }
       ],
       "method": "Put the ice pop in a highball glass, then add the soju and cider." },
